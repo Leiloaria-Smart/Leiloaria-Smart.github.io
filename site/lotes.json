@@ -1,551 +1,11 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-11-28T03:54:08.908Z",
- "total": 65,
- "totalPracas": 70,
- "primeiraData": "2026-11-30",
+ "atualizadoEm": "2026-12-01T02:02:10.800Z",
+ "total": 45,
+ "totalPracas": 50,
+ "primeiraData": "2026-12-02",
  "ultimaData": "2026-12-30",
  "lotes": [
-  {
-   "id": 1899,
-   "titulo": "Lote Urbano 392m² – Loanda/PR",
-   "url": "https://leiloariasmart.com.br/imovel/1899",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/c1fad16296b8c3e0dabf4291fb005950.jpg",
-   "tipo": "Terreno",
-   "cidade": "Loanda",
-   "uf": "PR",
-   "modalidade": "Extrajudicial",
-   "comitente": "CRESOL PIONEIRA",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 45.000,00",
-   "visitas": 5871,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:00",
-     "valor": "R$ 45.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1967,
-   "titulo": "Box de Garagem – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1967",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/ee77f0545e62423e46b552d7da2afe0c.jpg",
-   "tipo": "Outros",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 18.000,00",
-   "visitas": 2932,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:00",
-     "valor": "R$ 18.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1969,
-   "titulo": "Casa 360m² – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1969",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/96f29405a6f1a378e4ca1dc738f8802f.jpg",
-   "tipo": "Casa",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 214.000,00",
-   "visitas": 1800,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:10",
-     "valor": "R$ 214.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1900,
-   "titulo": "Área Rural 96.800m² – Iporã/PR",
-   "url": "https://leiloariasmart.com.br/imovel/1900",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/64e5a5f05670fbda0697ca05811a3f2b.jpg",
-   "tipo": "Terreno",
-   "cidade": "Iporã",
-   "uf": "PR",
-   "modalidade": "Extrajudicial",
-   "comitente": "CRESOL PIONEIRA",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 550.000,00",
-   "visitas": 5531,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:15",
-     "valor": "R$ 550.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1975,
-   "titulo": "Casa 218m² – São Gonçalo/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1975",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/20bce6a9c99ed5f568fbc917fa2d6b71.jpg",
-   "tipo": "Casa",
-   "cidade": "São Gonçalo",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 24.000,00",
-   "visitas": 1775,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:20",
-     "valor": "R$ 24.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1901,
-   "titulo": "Galpão Comercial 585m² – Loanda/PR",
-   "url": "https://leiloariasmart.com.br/imovel/1901",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/449c31df76e8dc1920e1fb52d7e54c94.jpg",
-   "tipo": "Galpão",
-   "cidade": "Loanda",
-   "uf": "PR",
-   "modalidade": "Extrajudicial",
-   "comitente": "CRESOL PIONEIRA",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 450.000,00",
-   "visitas": 5976,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:30",
-     "valor": "R$ 450.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1976,
-   "titulo": "Box de Garagem – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1976",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/2b7e7b7f91eb9bd9d9e3621a884b47e4.jpg",
-   "tipo": "Outros",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 18.000,00",
-   "visitas": 2201,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:30",
-     "valor": "R$ 18.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1977,
-   "titulo": "Apartamento – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1977",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/9b8a009ff8be51f98c09c5ecbfaf2401.jpg",
-   "tipo": "Apartamento",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 480.000,00",
-   "visitas": 1745,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:40",
-     "valor": "R$ 480.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1902,
-   "titulo": "Casa Residencial 186m² – Cajuru/SP",
-   "url": "https://leiloariasmart.com.br/imovel/1902",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/5b3e3fe9a9f8a2cd4b5a6458060a5cee.jpg",
-   "tipo": "Casa",
-   "cidade": "Cajuru",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "CRESOL PIONEIRA",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 325.000,00",
-   "visitas": 4904,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:45",
-     "valor": "R$ 325.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1978,
-   "titulo": "Casa em Condomínio 296m² – Niterói/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1978",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/92591d2340b4062ef14497a5ca494ad9.jpg",
-   "tipo": "Casa de Condomínio",
-   "cidade": "Niterói",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 435.000,00",
-   "visitas": 2769,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "10:50",
-     "valor": "R$ 435.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1903,
-   "titulo": "Lote + Barracão 1.648m² – Dois Vizinhos/PR",
-   "url": "https://leiloariasmart.com.br/imovel/1903",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/45aca140be3865ccd65741383cabc697.jpg",
-   "tipo": "Terreno",
-   "cidade": "Dois Vizinhos",
-   "uf": "PR",
-   "modalidade": "Extrajudicial",
-   "comitente": "CRESOL PIONEIRA",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 800.000,00",
-   "visitas": 4834,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "11:00",
-     "valor": "R$ 800.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1979,
-   "titulo": "Casa – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1979",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/0729e6e9f1ab4d26d35f2fd021b12d69.jpg",
-   "tipo": "Casa",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 222.000,00",
-   "visitas": 1739,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "11:00",
-     "valor": "R$ 222.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1974,
-   "titulo": "Casa 325m² – Nova Iguaçu/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1974",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/3e4619e4235d9e3138274c6700b376a3.jpg",
-   "tipo": "Casa",
-   "cidade": "Nova Iguaçu",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 578.000,00",
-   "visitas": 1676,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "11:10",
-     "valor": "R$ 578.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1973,
-   "titulo": "Apartamento – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1973",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/c2e65dcfd7d0de5be3f9cf65e5af4d34.jpg",
-   "tipo": "Apartamento",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 2.762.000,00",
-   "visitas": 1773,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "11:20",
-     "valor": "R$ 2.762.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1972,
-   "titulo": "Casa 310m² – Maricá/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1972",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/92946147bf8fb328b7fa4e90c0ec9539.jpg",
-   "tipo": "Casa",
-   "cidade": "Maricá",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 360.000,00",
-   "visitas": 1731,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "11:30",
-     "valor": "R$ 360.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1971,
-   "titulo": "Sala Comercial – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1971",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/361fa0caa38bc3e264b199615a007ca2.jpg",
-   "tipo": "Sala comercial",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 90.000,00",
-   "visitas": 1687,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "11:40",
-     "valor": "R$ 90.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1970,
-   "titulo": "Sala Comercial – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1970",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/582b5007dee0a95fca4a3b20fe4d8895.jpg",
-   "tipo": "Sala comercial",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 109.000,00",
-   "visitas": 1706,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "11:50",
-     "valor": "R$ 109.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1966,
-   "titulo": "Loja – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1966",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/94d2b4e6cedf47ff9f14115a65838083.jpg",
-   "tipo": "Loja",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 933.000,00",
-   "visitas": 1686,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "12:00",
-     "valor": "R$ 933.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1968,
-   "titulo": "Apartamento 71m² – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1968",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/4997da7cea9ef24fdf45e56aad18cf7d.jpg",
-   "tipo": "Apartamento",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Enforce",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 179.000,00",
-   "visitas": 1703,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "12:00",
-     "valor": "R$ 179.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1923,
-   "titulo": "Casa 370m² – Guararema/SP",
-   "url": "https://leiloariasmart.com.br/imovel/1923",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/85f565a93560761191606605efc4dc86.jpg",
-   "tipo": "Casa",
-   "cidade": "Guararema",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "VERT Companhia Securitizadora",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 1.600.000,00",
-   "visitas": 2626,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-11-30",
-     "dataBr": "30/11/2026",
-     "hora": "14:00",
-     "valor": "R$ 1.600.000,00",
-     "encerrada": false
-    }
-   ]
-  },
   {
    "id": 1922,
    "titulo": "Terreno 17.450m² Itapetininga/SP",
@@ -560,7 +20,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.179.802,16",
-   "visitas": 2482,
+   "visitas": 2839,
    "pracas": [
     {
      "ordem": 1,
@@ -587,7 +47,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 2167,
+   "visitas": 2505,
    "pracas": [
     {
      "ordem": 1,
@@ -604,7 +64,7 @@
    "id": 2013,
    "titulo": "Galpão Industrial 910m² – Itaúna/MG",
    "url": "https://leiloariasmart.com.br/imovel/2013",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/75a9b61774898f39f6e3e8c7b8668108.jpg",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/538def2b68de674aba6d5ea40f76a0ed.jpg",
    "tipo": "Galpão",
    "cidade": "Itaúna",
    "uf": "MG",
@@ -614,7 +74,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 999.900,00",
-   "visitas": 68,
+   "visitas": 467,
    "pracas": [
     {
      "ordem": 1,
@@ -641,7 +101,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 429.900,00",
-   "visitas": 67,
+   "visitas": 543,
    "pracas": [
     {
      "ordem": 1,
@@ -668,7 +128,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.900,00",
-   "visitas": 64,
+   "visitas": 831,
    "pracas": [
     {
      "ordem": 1,
@@ -695,7 +155,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 349.900,00",
-   "visitas": 64,
+   "visitas": 818,
    "pracas": [
     {
      "ordem": 1,
@@ -712,7 +172,7 @@
    "id": 2019,
    "titulo": "Casa 171m² – Juazeiro do Norte/CE",
    "url": "https://leiloariasmart.com.br/imovel/2019",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/3d6aec9979d98b747d7012b807e62210.jpg",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/b6f3166aedb56e922feb7887517c291b.jpg",
    "tipo": "Casa",
    "cidade": "Juazeiro do Norte",
    "uf": "CE",
@@ -722,7 +182,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 299.900,00",
-   "visitas": 58,
+   "visitas": 457,
    "pracas": [
     {
      "ordem": 1,
@@ -739,7 +199,7 @@
    "id": 2016,
    "titulo": "Casa 233m² – Carazinho/RS",
    "url": "https://leiloariasmart.com.br/imovel/2016",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/08294d2b6d13e15a4939259c9c6b61f9.jpg",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/ac2b7eedc10dbbef624c47f5d41ccfa8.jpg",
    "tipo": "Casa",
    "cidade": "Carazinho",
    "uf": "RS",
@@ -749,7 +209,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 63,
+   "visitas": 779,
    "pracas": [
     {
      "ordem": 1,
@@ -776,7 +236,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 70,
+   "visitas": 966,
    "pracas": [
     {
      "ordem": 1,
@@ -803,7 +263,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 249.900,00",
-   "visitas": 65,
+   "visitas": 502,
    "pracas": [
     {
      "ordem": 1,
@@ -820,7 +280,7 @@
    "id": 2018,
    "titulo": "Prédio Residencial 177m² – Posse/GO",
    "url": "https://leiloariasmart.com.br/imovel/2018",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/b6d0cc2ec5ec7dcef3f6bf28a099c28b.jpg",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/82d36656fd58eb28bc5146c0aaa3a91b.jpg",
    "tipo": "Prédio",
    "cidade": "Posse",
    "uf": "GO",
@@ -830,7 +290,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 219.900,00",
-   "visitas": 56,
+   "visitas": 682,
    "pracas": [
     {
      "ordem": 1,
@@ -847,7 +307,7 @@
    "id": 2015,
    "titulo": "Casa 180m² – São Carlos/SP",
    "url": "https://leiloariasmart.com.br/imovel/2015",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/083427a8e12c4d107125851cbaf3596b.jpg",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/8defdc6edfceb33b8d5cfeaaa7a760b7.jpg",
    "tipo": "Casa",
    "cidade": "São Carlos",
    "uf": "SP",
@@ -857,7 +317,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 199.900,00",
-   "visitas": 63,
+   "visitas": 777,
    "pracas": [
     {
      "ordem": 1,
@@ -874,7 +334,7 @@
    "id": 2011,
    "titulo": "Sala Comercial 43m² – Resende/RJ",
    "url": "https://leiloariasmart.com.br/imovel/2011",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/cd95f67f7c26e764292a194c3c3e284d.jpg",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/a08365b3a28e0949c4cb86027f5c4130.jpg",
    "tipo": "Sala comercial",
    "cidade": "Resende",
    "uf": "RJ",
@@ -884,7 +344,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.900,00",
-   "visitas": 67,
+   "visitas": 435,
    "pracas": [
     {
      "ordem": 1,
@@ -899,10 +359,10 @@
   },
   {
    "id": 2017,
-   "titulo": "Prédio Residencial 139m² – Gravataí/RS",
+   "titulo": "Casa Residencial 139m² – Gravataí/RS",
    "url": "https://leiloariasmart.com.br/imovel/2017",
    "imagem": "https://leiloariasmart.com.br/_admin_/upload/78533688c69f0faf56a23c3d2747ec1c.jpg",
-   "tipo": "Prédio",
+   "tipo": "Casa",
    "cidade": "Gravataí",
    "uf": "RS",
    "modalidade": "Extrajudicial",
@@ -911,7 +371,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.900,00",
-   "visitas": 60,
+   "visitas": 713,
    "pracas": [
     {
      "ordem": 1,
@@ -938,7 +398,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 1880,
+   "visitas": 2677,
    "pracas": [
     {
      "ordem": 1,
@@ -965,7 +425,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 3.500.000,00",
-   "visitas": 1349,
+   "visitas": 1725,
    "pracas": [
     {
      "ordem": 1,
@@ -992,7 +452,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.000,00",
-   "visitas": 702,
+   "visitas": 1385,
    "pracas": [
     {
      "ordem": 1,
@@ -1019,7 +479,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 176.000,00",
-   "visitas": 694,
+   "visitas": 1476,
    "pracas": [
     {
      "ordem": 1,
@@ -1046,7 +506,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 159.000,00",
-   "visitas": 612,
+   "visitas": 1316,
    "pracas": [
     {
      "ordem": 1,
@@ -1073,7 +533,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 90.000,00",
-   "visitas": 611,
+   "visitas": 1249,
    "pracas": [
     {
      "ordem": 1,
@@ -1100,7 +560,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 310,
+   "visitas": 669,
    "pracas": [
     {
      "ordem": 1,
@@ -1127,7 +587,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 500.000,00",
-   "visitas": 560,
+   "visitas": 1170,
    "pracas": [
     {
      "ordem": 1,
@@ -1154,7 +614,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 390.000,00",
-   "visitas": 496,
+   "visitas": 1210,
    "pracas": [
     {
      "ordem": 1,
@@ -1181,7 +641,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 290,
+   "visitas": 608,
    "pracas": [
     {
      "ordem": 1,
@@ -1208,7 +668,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 120.000,00",
-   "visitas": 303,
+   "visitas": 644,
    "pracas": [
     {
      "ordem": 1,
@@ -1235,7 +695,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 800.000,00",
-   "visitas": 303,
+   "visitas": 660,
    "pracas": [
     {
      "ordem": 1,
@@ -1262,7 +722,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 150.000,00",
-   "visitas": 304,
+   "visitas": 625,
    "pracas": [
     {
      "ordem": 1,
@@ -1289,7 +749,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 304,
+   "visitas": 629,
    "pracas": [
     {
      "ordem": 1,
@@ -1316,7 +776,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 340.000,00",
-   "visitas": 315,
+   "visitas": 692,
    "pracas": [
     {
      "ordem": 1,
@@ -1343,7 +803,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 467,
+   "visitas": 1082,
    "pracas": [
     {
      "ordem": 1,
@@ -1370,7 +830,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 626,
+   "visitas": 1228,
    "pracas": [
     {
      "ordem": 1,
@@ -1397,7 +857,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.900.000,00",
-   "visitas": 404,
+   "visitas": 746,
    "pracas": [
     {
      "ordem": 1,
@@ -1424,7 +884,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 295.000,00",
-   "visitas": 413,
+   "visitas": 744,
    "pracas": [
     {
      "ordem": 1,
@@ -1451,7 +911,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 480,
+   "visitas": 866,
    "pracas": [
     {
      "ordem": 1,
@@ -1478,7 +938,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.000,00",
-   "visitas": 601,
+   "visitas": 1175,
    "pracas": [
     {
      "ordem": 1,
@@ -1505,7 +965,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 140.000,00",
-   "visitas": 409,
+   "visitas": 729,
    "pracas": [
     {
      "ordem": 1,
@@ -1532,7 +992,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 65.000,00",
-   "visitas": 415,
+   "visitas": 735,
    "pracas": [
     {
      "ordem": 1,
@@ -1559,7 +1019,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 6.150.000,00",
-   "visitas": 1613,
+   "visitas": 1965,
    "pracas": [
     {
      "ordem": 1,
@@ -1586,7 +1046,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 2385,
+   "visitas": 2705,
    "pracas": [
     {
      "ordem": 1,
@@ -1613,7 +1073,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 70.000,00",
-   "visitas": 2461,
+   "visitas": 2780,
    "pracas": [
     {
      "ordem": 1,
@@ -1640,7 +1100,7 @@
    "desconto": "-0%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 388.144,00",
-   "visitas": 1780,
+   "visitas": 2119,
    "pracas": [
     {
      "ordem": 1,
@@ -1676,7 +1136,7 @@
    "desconto": "-0%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 388.144,00",
-   "visitas": 1788,
+   "visitas": 2141,
    "pracas": [
     {
      "ordem": 1,
@@ -1712,7 +1172,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 1435,
+   "visitas": 2249,
    "pracas": [
     {
      "ordem": 1,
@@ -1748,7 +1208,7 @@
    "desconto": "26%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 2.794.422,23",
-   "visitas": 551,
+   "visitas": 1169,
    "pracas": [
     {
      "ordem": 1,
@@ -1784,7 +1244,7 @@
    "desconto": "-6%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 1.764.925,86",
-   "visitas": 239,
+   "visitas": 552,
    "pracas": [
     {
      "ordem": 1,
