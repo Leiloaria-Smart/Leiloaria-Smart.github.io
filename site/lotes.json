@@ -1,8 +1,8 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-12-01T02:02:10.800Z",
- "total": 45,
- "totalPracas": 50,
+ "atualizadoEm": "2026-12-02T10:52:06.580Z",
+ "total": 46,
+ "totalPracas": 51,
  "primeiraData": "2026-12-02",
  "ultimaData": "2026-12-30",
  "lotes": [
@@ -20,7 +20,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.179.802,16",
-   "visitas": 2839,
+   "visitas": 3062,
    "pracas": [
     {
      "ordem": 1,
@@ -47,7 +47,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 2505,
+   "visitas": 2708,
    "pracas": [
     {
      "ordem": 1,
@@ -74,7 +74,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 999.900,00",
-   "visitas": 467,
+   "visitas": 693,
    "pracas": [
     {
      "ordem": 1,
@@ -101,7 +101,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 429.900,00",
-   "visitas": 543,
+   "visitas": 752,
    "pracas": [
     {
      "ordem": 1,
@@ -128,7 +128,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.900,00",
-   "visitas": 831,
+   "visitas": 1201,
    "pracas": [
     {
      "ordem": 1,
@@ -155,7 +155,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 349.900,00",
-   "visitas": 818,
+   "visitas": 1238,
    "pracas": [
     {
      "ordem": 1,
@@ -182,7 +182,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 299.900,00",
-   "visitas": 457,
+   "visitas": 639,
    "pracas": [
     {
      "ordem": 1,
@@ -191,33 +191,6 @@
      "dataBr": "14/12/2026",
      "hora": "10:00",
      "valor": "R$ 299.900,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2016,
-   "titulo": "Casa 233m² – Carazinho/RS",
-   "url": "https://leiloariasmart.com.br/imovel/2016",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/ac2b7eedc10dbbef624c47f5d41ccfa8.jpg",
-   "tipo": "Casa",
-   "cidade": "Carazinho",
-   "uf": "RS",
-   "modalidade": "Extrajudicial",
-   "comitente": "Banco Bari",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 269.900,00",
-   "visitas": 779,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-14",
-     "dataBr": "14/12/2026",
-     "hora": "10:00",
-     "valor": "R$ 269.900,00",
      "encerrada": false
     }
    ]
@@ -236,7 +209,34 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 966,
+   "visitas": 1395,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-14",
+     "dataBr": "14/12/2026",
+     "hora": "10:00",
+     "valor": "R$ 269.900,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2016,
+   "titulo": "Casa 233m² – Carazinho/RS",
+   "url": "https://leiloariasmart.com.br/imovel/2016",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/ac2b7eedc10dbbef624c47f5d41ccfa8.jpg",
+   "tipo": "Casa",
+   "cidade": "Carazinho",
+   "uf": "RS",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Bari",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 269.900,00",
+   "visitas": 1173,
    "pracas": [
     {
      "ordem": 1,
@@ -263,7 +263,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 249.900,00",
-   "visitas": 502,
+   "visitas": 711,
    "pracas": [
     {
      "ordem": 1,
@@ -290,7 +290,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 219.900,00",
-   "visitas": 682,
+   "visitas": 1143,
    "pracas": [
     {
      "ordem": 1,
@@ -317,7 +317,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 199.900,00",
-   "visitas": 777,
+   "visitas": 1101,
    "pracas": [
     {
      "ordem": 1,
@@ -344,7 +344,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.900,00",
-   "visitas": 435,
+   "visitas": 633,
    "pracas": [
     {
      "ordem": 1,
@@ -371,7 +371,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.900,00",
-   "visitas": 713,
+   "visitas": 1182,
    "pracas": [
     {
      "ordem": 1,
@@ -398,7 +398,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 2677,
+   "visitas": 3030,
    "pracas": [
     {
      "ordem": 1,
@@ -425,7 +425,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 3.500.000,00",
-   "visitas": 1725,
+   "visitas": 1913,
    "pracas": [
     {
      "ordem": 1,
@@ -452,7 +452,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.000,00",
-   "visitas": 1385,
+   "visitas": 1655,
    "pracas": [
     {
      "ordem": 1,
@@ -479,7 +479,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 176.000,00",
-   "visitas": 1476,
+   "visitas": 1879,
    "pracas": [
     {
      "ordem": 1,
@@ -506,7 +506,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 159.000,00",
-   "visitas": 1316,
+   "visitas": 1622,
    "pracas": [
     {
      "ordem": 1,
@@ -533,7 +533,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 90.000,00",
-   "visitas": 1249,
+   "visitas": 1540,
    "pracas": [
     {
      "ordem": 1,
@@ -560,7 +560,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 669,
+   "visitas": 857,
    "pracas": [
     {
      "ordem": 1,
@@ -587,7 +587,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 500.000,00",
-   "visitas": 1170,
+   "visitas": 1457,
    "pracas": [
     {
      "ordem": 1,
@@ -614,7 +614,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 390.000,00",
-   "visitas": 1210,
+   "visitas": 1523,
    "pracas": [
     {
      "ordem": 1,
@@ -641,7 +641,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 608,
+   "visitas": 777,
    "pracas": [
     {
      "ordem": 1,
@@ -668,7 +668,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 120.000,00",
-   "visitas": 644,
+   "visitas": 821,
    "pracas": [
     {
      "ordem": 1,
@@ -695,7 +695,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 800.000,00",
-   "visitas": 660,
+   "visitas": 838,
    "pracas": [
     {
      "ordem": 1,
@@ -722,7 +722,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 150.000,00",
-   "visitas": 625,
+   "visitas": 803,
    "pracas": [
     {
      "ordem": 1,
@@ -749,7 +749,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 629,
+   "visitas": 817,
    "pracas": [
     {
      "ordem": 1,
@@ -776,7 +776,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 340.000,00",
-   "visitas": 692,
+   "visitas": 884,
    "pracas": [
     {
      "ordem": 1,
@@ -803,7 +803,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 1082,
+   "visitas": 1329,
    "pracas": [
     {
      "ordem": 1,
@@ -830,7 +830,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 1228,
+   "visitas": 1506,
    "pracas": [
     {
      "ordem": 1,
@@ -857,7 +857,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.900.000,00",
-   "visitas": 746,
+   "visitas": 920,
    "pracas": [
     {
      "ordem": 1,
@@ -884,7 +884,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 295.000,00",
-   "visitas": 744,
+   "visitas": 915,
    "pracas": [
     {
      "ordem": 1,
@@ -911,7 +911,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 866,
+   "visitas": 1066,
    "pracas": [
     {
      "ordem": 1,
@@ -938,7 +938,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.000,00",
-   "visitas": 1175,
+   "visitas": 1456,
    "pracas": [
     {
      "ordem": 1,
@@ -965,7 +965,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 140.000,00",
-   "visitas": 729,
+   "visitas": 910,
    "pracas": [
     {
      "ordem": 1,
@@ -992,7 +992,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 65.000,00",
-   "visitas": 735,
+   "visitas": 920,
    "pracas": [
     {
      "ordem": 1,
@@ -1019,7 +1019,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 6.150.000,00",
-   "visitas": 1965,
+   "visitas": 2144,
    "pracas": [
     {
      "ordem": 1,
@@ -1046,7 +1046,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 2705,
+   "visitas": 2886,
    "pracas": [
     {
      "ordem": 1,
@@ -1073,7 +1073,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 70.000,00",
-   "visitas": 2780,
+   "visitas": 2964,
    "pracas": [
     {
      "ordem": 1,
@@ -1082,6 +1082,33 @@
      "dataBr": "18/12/2026",
      "hora": "14:00",
      "valor": "R$ 70.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2020,
+   "titulo": "Apartamento 186m² - São Paulo/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2020",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/449dfdc9a7186742d3c1a792cd7a3d18.jpg",
+   "tipo": "Apartamento",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "Volpi",
+   "situacao": "Desocupado",
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 4.200.000,00",
+   "visitas": 156,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-21",
+     "dataBr": "21/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 4.200.000,00",
      "encerrada": false
     }
    ]
@@ -1100,7 +1127,7 @@
    "desconto": "-0%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 388.144,00",
-   "visitas": 2119,
+   "visitas": 2348,
    "pracas": [
     {
      "ordem": 1,
@@ -1136,7 +1163,7 @@
    "desconto": "-0%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 388.144,00",
-   "visitas": 2141,
+   "visitas": 2355,
    "pracas": [
     {
      "ordem": 1,
@@ -1172,7 +1199,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 2249,
+   "visitas": 2620,
    "pracas": [
     {
      "ordem": 1,
@@ -1208,7 +1235,7 @@
    "desconto": "26%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 2.794.422,23",
-   "visitas": 1169,
+   "visitas": 1475,
    "pracas": [
     {
      "ordem": 1,
@@ -1244,7 +1271,7 @@
    "desconto": "-6%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 1.764.925,86",
-   "visitas": 552,
+   "visitas": 731,
    "pracas": [
     {
      "ordem": 1,
