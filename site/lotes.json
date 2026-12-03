@@ -1,6 +1,6 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-12-02T10:52:06.580Z",
+ "atualizadoEm": "2026-12-03T15:02:59.669Z",
  "total": 46,
  "totalPracas": 51,
  "primeiraData": "2026-12-02",
@@ -20,7 +20,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.179.802,16",
-   "visitas": 3062,
+   "visitas": 3310,
    "pracas": [
     {
      "ordem": 1,
@@ -29,6 +29,78 @@
      "dataBr": "03/12/2026",
      "hora": "14:00",
      "valor": "R$ 1.179.802,16",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 1934,
+   "titulo": "Lote Industrial 1.000m² – Limeira/SP",
+   "url": "https://leiloariasmart.com.br/imovel/1934",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/dac5452b9fa629ac065f76e165e07b77.jpeg",
+   "tipo": "Terreno",
+   "cidade": "Limeira",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "OCGT",
+   "situacao": "Desocupado",
+   "desconto": "-0%",
+   "descontoTexto": "abaixo na 2ª praça",
+   "precoDestaque": "R$ 388.606,64",
+   "visitas": 2610,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "1ª praça",
+     "data": "2026-12-02",
+     "dataBr": "02/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 388.144,00",
+     "encerrada": true
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2ª praça",
+     "data": "2026-12-04",
+     "dataBr": "04/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 388.606,64",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 1935,
+   "titulo": "Terreno 1.000m² – Limeira/SP",
+   "url": "https://leiloariasmart.com.br/imovel/1935",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/1ef2f4fa46ecbae382fcada66e80b669.jpeg",
+   "tipo": "Terreno",
+   "cidade": "Limeira",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "OCGT",
+   "situacao": "Desocupado",
+   "desconto": "-0%",
+   "descontoTexto": "abaixo na 2ª praça",
+   "precoDestaque": "R$ 388.517,87",
+   "visitas": 2606,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "1ª praça",
+     "data": "2026-12-02",
+     "dataBr": "02/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 388.144,00",
+     "encerrada": true
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2ª praça",
+     "data": "2026-12-04",
+     "dataBr": "04/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 388.517,87",
      "encerrada": false
     }
    ]
@@ -47,7 +119,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 2708,
+   "visitas": 2861,
    "pracas": [
     {
      "ordem": 1,
@@ -74,7 +146,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 999.900,00",
-   "visitas": 693,
+   "visitas": 856,
    "pracas": [
     {
      "ordem": 1,
@@ -101,7 +173,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 429.900,00",
-   "visitas": 752,
+   "visitas": 948,
    "pracas": [
     {
      "ordem": 1,
@@ -128,7 +200,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.900,00",
-   "visitas": 1201,
+   "visitas": 1536,
    "pracas": [
     {
      "ordem": 1,
@@ -155,7 +227,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 349.900,00",
-   "visitas": 1238,
+   "visitas": 1513,
    "pracas": [
     {
      "ordem": 1,
@@ -182,7 +254,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 299.900,00",
-   "visitas": 639,
+   "visitas": 800,
    "pracas": [
     {
      "ordem": 1,
@@ -209,7 +281,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 1395,
+   "visitas": 1744,
    "pracas": [
     {
      "ordem": 1,
@@ -236,7 +308,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 1173,
+   "visitas": 1453,
    "pracas": [
     {
      "ordem": 1,
@@ -263,7 +335,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 249.900,00",
-   "visitas": 711,
+   "visitas": 890,
    "pracas": [
     {
      "ordem": 1,
@@ -290,7 +362,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 219.900,00",
-   "visitas": 1143,
+   "visitas": 1439,
    "pracas": [
     {
      "ordem": 1,
@@ -317,7 +389,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 199.900,00",
-   "visitas": 1101,
+   "visitas": 1373,
    "pracas": [
     {
      "ordem": 1,
@@ -344,7 +416,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.900,00",
-   "visitas": 633,
+   "visitas": 791,
    "pracas": [
     {
      "ordem": 1,
@@ -371,7 +443,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.900,00",
-   "visitas": 1182,
+   "visitas": 1455,
    "pracas": [
     {
      "ordem": 1,
@@ -398,7 +470,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 3030,
+   "visitas": 3259,
    "pracas": [
     {
      "ordem": 1,
@@ -425,7 +497,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 3.500.000,00",
-   "visitas": 1913,
+   "visitas": 2059,
    "pracas": [
     {
      "ordem": 1,
@@ -452,7 +524,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.000,00",
-   "visitas": 1655,
+   "visitas": 1886,
    "pracas": [
     {
      "ordem": 1,
@@ -479,7 +551,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 176.000,00",
-   "visitas": 1879,
+   "visitas": 2160,
    "pracas": [
     {
      "ordem": 1,
@@ -506,7 +578,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 159.000,00",
-   "visitas": 1622,
+   "visitas": 1872,
    "pracas": [
     {
      "ordem": 1,
@@ -533,7 +605,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 90.000,00",
-   "visitas": 1540,
+   "visitas": 1781,
    "pracas": [
     {
      "ordem": 1,
@@ -560,7 +632,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 857,
+   "visitas": 998,
    "pracas": [
     {
      "ordem": 1,
@@ -587,7 +659,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 500.000,00",
-   "visitas": 1457,
+   "visitas": 1634,
    "pracas": [
     {
      "ordem": 1,
@@ -614,7 +686,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 390.000,00",
-   "visitas": 1523,
+   "visitas": 1740,
    "pracas": [
     {
      "ordem": 1,
@@ -641,7 +713,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 777,
+   "visitas": 911,
    "pracas": [
     {
      "ordem": 1,
@@ -668,7 +740,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 120.000,00",
-   "visitas": 821,
+   "visitas": 966,
    "pracas": [
     {
      "ordem": 1,
@@ -695,7 +767,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 800.000,00",
-   "visitas": 838,
+   "visitas": 984,
    "pracas": [
     {
      "ordem": 1,
@@ -722,7 +794,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 150.000,00",
-   "visitas": 803,
+   "visitas": 952,
    "pracas": [
     {
      "ordem": 1,
@@ -749,7 +821,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 817,
+   "visitas": 958,
    "pracas": [
     {
      "ordem": 1,
@@ -776,7 +848,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 340.000,00",
-   "visitas": 884,
+   "visitas": 1039,
    "pracas": [
     {
      "ordem": 1,
@@ -803,7 +875,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 1329,
+   "visitas": 1589,
    "pracas": [
     {
      "ordem": 1,
@@ -830,7 +902,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 1506,
+   "visitas": 1744,
    "pracas": [
     {
      "ordem": 1,
@@ -857,7 +929,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.900.000,00",
-   "visitas": 920,
+   "visitas": 1062,
    "pracas": [
     {
      "ordem": 1,
@@ -884,7 +956,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 295.000,00",
-   "visitas": 915,
+   "visitas": 1059,
    "pracas": [
     {
      "ordem": 1,
@@ -911,7 +983,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 1066,
+   "visitas": 1237,
    "pracas": [
     {
      "ordem": 1,
@@ -938,7 +1010,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.000,00",
-   "visitas": 1456,
+   "visitas": 1674,
    "pracas": [
     {
      "ordem": 1,
@@ -965,7 +1037,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 140.000,00",
-   "visitas": 910,
+   "visitas": 1061,
    "pracas": [
     {
      "ordem": 1,
@@ -992,7 +1064,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 65.000,00",
-   "visitas": 920,
+   "visitas": 1060,
    "pracas": [
     {
      "ordem": 1,
@@ -1019,7 +1091,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 6.150.000,00",
-   "visitas": 2144,
+   "visitas": 2288,
    "pracas": [
     {
      "ordem": 1,
@@ -1046,7 +1118,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 2886,
+   "visitas": 3024,
    "pracas": [
     {
      "ordem": 1,
@@ -1073,7 +1145,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 70.000,00",
-   "visitas": 2964,
+   "visitas": 3108,
    "pracas": [
     {
      "ordem": 1,
@@ -1100,7 +1172,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 4.200.000,00",
-   "visitas": 156,
+   "visitas": 315,
    "pracas": [
     {
      "ordem": 1,
@@ -1109,78 +1181,6 @@
      "dataBr": "21/12/2026",
      "hora": "14:00",
      "valor": "R$ 4.200.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1934,
-   "titulo": "Lote Industrial 1.000m² – Limeira/SP",
-   "url": "https://leiloariasmart.com.br/imovel/1934",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/dac5452b9fa629ac065f76e165e07b77.jpeg",
-   "tipo": "Terreno",
-   "cidade": "Limeira",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "OCGT",
-   "situacao": "Desocupado",
-   "desconto": "-0%",
-   "descontoTexto": "abaixo na 2ª praça",
-   "precoDestaque": "R$ 388.144,00",
-   "visitas": 2348,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "1ª praça",
-     "data": "2026-12-02",
-     "dataBr": "02/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 388.144,00",
-     "encerrada": false
-    },
-    {
-     "ordem": 2,
-     "rotulo": "2ª praça",
-     "data": "2026-12-04",
-     "dataBr": "04/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 388.606,64",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1935,
-   "titulo": "Terreno 1.000m² – Limeira/SP",
-   "url": "https://leiloariasmart.com.br/imovel/1935",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/1ef2f4fa46ecbae382fcada66e80b669.jpeg",
-   "tipo": "Terreno",
-   "cidade": "Limeira",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "OCGT",
-   "situacao": "Desocupado",
-   "desconto": "-0%",
-   "descontoTexto": "abaixo na 2ª praça",
-   "precoDestaque": "R$ 388.144,00",
-   "visitas": 2355,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "1ª praça",
-     "data": "2026-12-02",
-     "dataBr": "02/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 388.144,00",
-     "encerrada": false
-    },
-    {
-     "ordem": 2,
-     "rotulo": "2ª praça",
-     "data": "2026-12-04",
-     "dataBr": "04/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 388.517,87",
      "encerrada": false
     }
    ]
@@ -1199,7 +1199,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 2620,
+   "visitas": 3037,
    "pracas": [
     {
      "ordem": 1,
@@ -1235,7 +1235,7 @@
    "desconto": "26%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 2.794.422,23",
-   "visitas": 1475,
+   "visitas": 1727,
    "pracas": [
     {
      "ordem": 1,
@@ -1271,7 +1271,7 @@
    "desconto": "-6%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 1.764.925,86",
-   "visitas": 731,
+   "visitas": 874,
    "pracas": [
     {
      "ordem": 1,
