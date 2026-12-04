@@ -1,38 +1,11 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-12-03T15:02:59.669Z",
+ "atualizadoEm": "2026-12-04T08:43:58.193Z",
  "total": 46,
- "totalPracas": 51,
+ "totalPracas": 52,
  "primeiraData": "2026-12-02",
- "ultimaData": "2026-12-30",
+ "ultimaData": "2027-01-14",
  "lotes": [
-  {
-   "id": 1922,
-   "titulo": "Terreno 17.450m² Itapetininga/SP",
-   "url": "https://leiloariasmart.com.br/imovel/1922",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/c96f133a00eeeed81a3eaf1c11bd61b4.jpg",
-   "tipo": "Terreno",
-   "cidade": "Itapetininga",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "FIDC Crediblue",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 1.179.802,16",
-   "visitas": 3310,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-03",
-     "dataBr": "03/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 1.179.802,16",
-     "encerrada": false
-    }
-   ]
-  },
   {
    "id": 1934,
    "titulo": "Lote Industrial 1.000m² – Limeira/SP",
@@ -47,7 +20,7 @@
    "desconto": "-0%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 388.606,64",
-   "visitas": 2610,
+   "visitas": 2731,
    "pracas": [
     {
      "ordem": 1,
@@ -83,7 +56,7 @@
    "desconto": "-0%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 388.517,87",
-   "visitas": 2606,
+   "visitas": 2725,
    "pracas": [
     {
      "ordem": 1,
@@ -119,7 +92,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 2861,
+   "visitas": 2959,
    "pracas": [
     {
      "ordem": 1,
@@ -146,7 +119,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 999.900,00",
-   "visitas": 856,
+   "visitas": 950,
    "pracas": [
     {
      "ordem": 1,
@@ -173,7 +146,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 429.900,00",
-   "visitas": 948,
+   "visitas": 1043,
    "pracas": [
     {
      "ordem": 1,
@@ -200,7 +173,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.900,00",
-   "visitas": 1536,
+   "visitas": 1688,
    "pracas": [
     {
      "ordem": 1,
@@ -227,7 +200,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 349.900,00",
-   "visitas": 1513,
+   "visitas": 1694,
    "pracas": [
     {
      "ordem": 1,
@@ -254,7 +227,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 299.900,00",
-   "visitas": 800,
+   "visitas": 892,
    "pracas": [
     {
      "ordem": 1,
@@ -281,7 +254,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 1744,
+   "visitas": 1945,
    "pracas": [
     {
      "ordem": 1,
@@ -308,7 +281,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 1453,
+   "visitas": 1618,
    "pracas": [
     {
      "ordem": 1,
@@ -335,7 +308,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 249.900,00",
-   "visitas": 890,
+   "visitas": 991,
    "pracas": [
     {
      "ordem": 1,
@@ -362,7 +335,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 219.900,00",
-   "visitas": 1439,
+   "visitas": 1626,
    "pracas": [
     {
      "ordem": 1,
@@ -389,7 +362,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 199.900,00",
-   "visitas": 1373,
+   "visitas": 1534,
    "pracas": [
     {
      "ordem": 1,
@@ -416,7 +389,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.900,00",
-   "visitas": 791,
+   "visitas": 885,
    "pracas": [
     {
      "ordem": 1,
@@ -443,7 +416,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.900,00",
-   "visitas": 1455,
+   "visitas": 1644,
    "pracas": [
     {
      "ordem": 1,
@@ -470,7 +443,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 3259,
+   "visitas": 3430,
    "pracas": [
     {
      "ordem": 1,
@@ -497,7 +470,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 3.500.000,00",
-   "visitas": 2059,
+   "visitas": 2152,
    "pracas": [
     {
      "ordem": 1,
@@ -524,7 +497,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.000,00",
-   "visitas": 1886,
+   "visitas": 2026,
    "pracas": [
     {
      "ordem": 1,
@@ -551,7 +524,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 176.000,00",
-   "visitas": 2160,
+   "visitas": 2347,
    "pracas": [
     {
      "ordem": 1,
@@ -578,7 +551,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 159.000,00",
-   "visitas": 1872,
+   "visitas": 2062,
    "pracas": [
     {
      "ordem": 1,
@@ -605,7 +578,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 90.000,00",
-   "visitas": 1781,
+   "visitas": 1930,
    "pracas": [
     {
      "ordem": 1,
@@ -632,7 +605,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 998,
+   "visitas": 1096,
    "pracas": [
     {
      "ordem": 1,
@@ -659,7 +632,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 500.000,00",
-   "visitas": 1634,
+   "visitas": 1768,
    "pracas": [
     {
      "ordem": 1,
@@ -686,7 +659,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 390.000,00",
-   "visitas": 1740,
+   "visitas": 1885,
    "pracas": [
     {
      "ordem": 1,
@@ -713,7 +686,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 911,
+   "visitas": 1001,
    "pracas": [
     {
      "ordem": 1,
@@ -740,7 +713,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 120.000,00",
-   "visitas": 966,
+   "visitas": 1058,
    "pracas": [
     {
      "ordem": 1,
@@ -767,7 +740,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 800.000,00",
-   "visitas": 984,
+   "visitas": 1074,
    "pracas": [
     {
      "ordem": 1,
@@ -794,7 +767,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 150.000,00",
-   "visitas": 952,
+   "visitas": 1043,
    "pracas": [
     {
      "ordem": 1,
@@ -821,7 +794,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 958,
+   "visitas": 1054,
    "pracas": [
     {
      "ordem": 1,
@@ -848,7 +821,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 340.000,00",
-   "visitas": 1039,
+   "visitas": 1136,
    "pracas": [
     {
      "ordem": 1,
@@ -875,7 +848,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 1589,
+   "visitas": 1753,
    "pracas": [
     {
      "ordem": 1,
@@ -902,7 +875,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 1744,
+   "visitas": 1940,
    "pracas": [
     {
      "ordem": 1,
@@ -929,7 +902,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.900.000,00",
-   "visitas": 1062,
+   "visitas": 1154,
    "pracas": [
     {
      "ordem": 1,
@@ -956,7 +929,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 295.000,00",
-   "visitas": 1059,
+   "visitas": 1148,
    "pracas": [
     {
      "ordem": 1,
@@ -983,7 +956,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 1237,
+   "visitas": 1342,
    "pracas": [
     {
      "ordem": 1,
@@ -1010,7 +983,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.000,00",
-   "visitas": 1674,
+   "visitas": 1830,
    "pracas": [
     {
      "ordem": 1,
@@ -1037,7 +1010,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 140.000,00",
-   "visitas": 1061,
+   "visitas": 1150,
    "pracas": [
     {
      "ordem": 1,
@@ -1046,33 +1019,6 @@
      "dataBr": "16/12/2026",
      "hora": "14:00",
      "valor": "R$ 140.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1990,
-   "titulo": "Casa 59m² - Bebedouro/SP",
-   "url": "https://leiloariasmart.com.br/imovel/1990",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/6c4e965ba9fdb34d5251f14941b66b99.jpg",
-   "tipo": "Casa",
-   "cidade": "Bebedouro",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 65.000,00",
-   "visitas": 1060,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 65.000,00",
      "encerrada": false
     }
    ]
@@ -1091,7 +1037,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 6.150.000,00",
-   "visitas": 2288,
+   "visitas": 2383,
    "pracas": [
     {
      "ordem": 1,
@@ -1100,6 +1046,42 @@
      "dataBr": "17/12/2026",
      "hora": "14:00",
      "valor": "R$ 6.150.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 1983,
+   "titulo": "Sala Comercial 65m² — Campo Novo/RS",
+   "url": "https://leiloariasmart.com.br/imovel/1983",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/e0c91a4f68d73ce3b41439a62cb457eb.jpg",
+   "tipo": "Sala comercial",
+   "cidade": "Campo Novo",
+   "uf": "RS",
+   "modalidade": "Extrajudicial",
+   "comitente": "Vara Judicial da Comarca de Campo Novo",
+   "situacao": null,
+   "desconto": "50%",
+   "descontoTexto": "abaixo na 2ª praça",
+   "precoDestaque": "R$ 40.000,00",
+   "visitas": 3254,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "1ª praça",
+     "data": "2026-12-03",
+     "dataBr": "03/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 80.000,00",
+     "encerrada": true
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2ª praça",
+     "data": "2026-12-17",
+     "dataBr": "17/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 40.000,00",
      "encerrada": false
     }
    ]
@@ -1118,7 +1100,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 3024,
+   "visitas": 3121,
    "pracas": [
     {
      "ordem": 1,
@@ -1145,7 +1127,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 70.000,00",
-   "visitas": 3108,
+   "visitas": 3200,
    "pracas": [
     {
      "ordem": 1,
@@ -1172,7 +1154,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 4.200.000,00",
-   "visitas": 315,
+   "visitas": 414,
    "pracas": [
     {
      "ordem": 1,
@@ -1186,37 +1168,28 @@
    ]
   },
   {
-   "id": 1983,
-   "titulo": "Sala Comercial 65m² — Campo Novo/RS",
-   "url": "https://leiloariasmart.com.br/imovel/1983",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/e0c91a4f68d73ce3b41439a62cb457eb.jpg",
-   "tipo": "Sala comercial",
-   "cidade": "Campo Novo",
-   "uf": "RS",
+   "id": 2021,
+   "titulo": "Casa Residencial 670m² - São Luís/MA",
+   "url": "https://leiloariasmart.com.br/imovel/2021",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/ba15c1742d3e55e913149d87d9f826df.jpg",
+   "tipo": "Casa",
+   "cidade": "São Luís",
+   "uf": "MA",
    "modalidade": "Extrajudicial",
-   "comitente": "Vara Judicial da Comarca de Campo Novo",
+   "comitente": "FIDC Crediblue",
    "situacao": null,
-   "desconto": "50%",
-   "descontoTexto": "abaixo na 2ª praça",
-   "precoDestaque": "R$ 80.000,00",
-   "visitas": 3037,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 1.350.000,00",
+   "visitas": 108,
    "pracas": [
     {
      "ordem": 1,
-     "rotulo": "1ª praça",
-     "data": "2026-12-03",
-     "dataBr": "03/12/2026",
+     "rotulo": "Praça única",
+     "data": "2027-01-05",
+     "dataBr": "05/01/2027",
      "hora": "14:00",
-     "valor": "R$ 80.000,00",
-     "encerrada": false
-    },
-    {
-     "ordem": 2,
-     "rotulo": "2ª praça",
-     "data": "2026-12-17",
-     "dataBr": "17/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 40.000,00",
+     "valor": "R$ 1.350.000,00",
      "encerrada": false
     }
    ]
@@ -1235,7 +1208,7 @@
    "desconto": "26%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 2.794.422,23",
-   "visitas": 1727,
+   "visitas": 1903,
    "pracas": [
     {
      "ordem": 1,
@@ -1271,7 +1244,7 @@
    "desconto": "-6%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 1.764.925,86",
-   "visitas": 874,
+   "visitas": 964,
    "pracas": [
     {
      "ordem": 1,
@@ -1289,6 +1262,42 @@
      "dataBr": "30/12/2026",
      "hora": "14:00",
      "valor": "R$ 1.878.864,73",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2022,
+   "titulo": "Apartamento 44m² – Curitiba/PR",
+   "url": "https://leiloariasmart.com.br/imovel/2022",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/fca83301e5594a975417d9427e92600c.jpg",
+   "tipo": "Apartamento",
+   "cidade": "Curitiba",
+   "uf": "PR",
+   "modalidade": "Extrajudicial",
+   "comitente": "VERT Companhia Securitizadora",
+   "situacao": null,
+   "desconto": "30%",
+   "descontoTexto": "abaixo na 2ª praça",
+   "precoDestaque": "R$ 135.827,39",
+   "visitas": 107,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "1ª praça",
+     "data": "2027-01-12",
+     "dataBr": "12/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 135.827,39",
+     "encerrada": false
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2ª praça",
+     "data": "2027-01-14",
+     "dataBr": "14/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 94.615,31",
      "encerrada": false
     }
    ]
