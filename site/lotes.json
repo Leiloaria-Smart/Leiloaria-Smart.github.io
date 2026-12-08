@@ -1,8 +1,8 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-12-08T01:59:05.859Z",
- "total": 50,
- "totalPracas": 57,
+ "atualizadoEm": "2026-12-08T23:32:54.524Z",
+ "total": 70,
+ "totalPracas": 77,
  "primeiraData": "2026-12-03",
  "ultimaData": "2027-01-14",
  "lotes": [
@@ -20,7 +20,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 999.900,00",
-   "visitas": 1428,
+   "visitas": 1558,
    "pracas": [
     {
      "ordem": 1,
@@ -47,7 +47,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 429.900,00",
-   "visitas": 1557,
+   "visitas": 1697,
    "pracas": [
     {
      "ordem": 1,
@@ -74,7 +74,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.900,00",
-   "visitas": 2384,
+   "visitas": 2546,
    "pracas": [
     {
      "ordem": 1,
@@ -101,7 +101,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 349.900,00",
-   "visitas": 2460,
+   "visitas": 2644,
    "pracas": [
     {
      "ordem": 1,
@@ -128,7 +128,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 299.900,00",
-   "visitas": 1339,
+   "visitas": 1459,
    "pracas": [
     {
      "ordem": 1,
@@ -137,33 +137,6 @@
      "dataBr": "14/12/2026",
      "hora": "10:00",
      "valor": "R$ 299.900,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2008,
-   "titulo": "Casa 300m² – Uberlândia/MG",
-   "url": "https://leiloariasmart.com.br/imovel/2008",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/94b4c1891d96c1059bd94bfbab34d213.jpg",
-   "tipo": "Casa",
-   "cidade": "Uberlândia",
-   "uf": "MG",
-   "modalidade": "Extrajudicial",
-   "comitente": "Banco Bari",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 269.900,00",
-   "visitas": 2770,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-14",
-     "dataBr": "14/12/2026",
-     "hora": "10:00",
-     "valor": "R$ 269.900,00",
      "encerrada": false
     }
    ]
@@ -182,7 +155,34 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 2431,
+   "visitas": 2630,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-14",
+     "dataBr": "14/12/2026",
+     "hora": "10:00",
+     "valor": "R$ 269.900,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2008,
+   "titulo": "Casa 300m² – Uberlândia/MG",
+   "url": "https://leiloariasmart.com.br/imovel/2008",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/94b4c1891d96c1059bd94bfbab34d213.jpg",
+   "tipo": "Casa",
+   "cidade": "Uberlândia",
+   "uf": "MG",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Bari",
+   "situacao": "Desocupado",
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 269.900,00",
+   "visitas": 2966,
    "pracas": [
     {
      "ordem": 1,
@@ -209,7 +209,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 249.900,00",
-   "visitas": 1592,
+   "visitas": 1730,
    "pracas": [
     {
      "ordem": 1,
@@ -236,7 +236,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 199.900,00",
-   "visitas": 2327,
+   "visitas": 2508,
    "pracas": [
     {
      "ordem": 1,
@@ -263,7 +263,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.900,00",
-   "visitas": 1352,
+   "visitas": 1477,
    "pracas": [
     {
      "ordem": 1,
@@ -290,7 +290,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.900,00",
-   "visitas": 2438,
+   "visitas": 2607,
    "pracas": [
     {
      "ordem": 1,
@@ -316,8 +316,8 @@
    "situacao": "Desocupado",
    "desconto": null,
    "descontoTexto": null,
-   "precoDestaque": "R$ 200.000,00",
-   "visitas": 4311,
+   "precoDestaque": "R$ 190.000,00",
+   "visitas": 4518,
    "pracas": [
     {
      "ordem": 1,
@@ -325,7 +325,7 @@
      "data": "2026-12-14",
      "dataBr": "14/12/2026",
      "hora": "14:00",
-     "valor": "R$ 200.000,00",
+     "valor": "R$ 190.000,00",
      "encerrada": false
     }
    ]
@@ -344,7 +344,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 3.500.000,00",
-   "visitas": 2590,
+   "visitas": 2707,
    "pracas": [
     {
      "ordem": 1,
@@ -371,7 +371,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.000,00",
-   "visitas": 2620,
+   "visitas": 2775,
    "pracas": [
     {
      "ordem": 1,
@@ -398,7 +398,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 176.000,00",
-   "visitas": 3158,
+   "visitas": 3376,
    "pracas": [
     {
      "ordem": 1,
@@ -425,7 +425,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 159.000,00",
-   "visitas": 2907,
+   "visitas": 3084,
    "pracas": [
     {
      "ordem": 1,
@@ -452,7 +452,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 90.000,00",
-   "visitas": 2664,
+   "visitas": 2838,
    "pracas": [
     {
      "ordem": 1,
@@ -479,7 +479,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 1556,
+   "visitas": 1668,
    "pracas": [
     {
      "ordem": 1,
@@ -506,7 +506,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 500.000,00",
-   "visitas": 2473,
+   "visitas": 2672,
    "pracas": [
     {
      "ordem": 1,
@@ -533,7 +533,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 390.000,00",
-   "visitas": 2569,
+   "visitas": 2718,
    "pracas": [
     {
      "ordem": 1,
@@ -560,7 +560,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 1433,
+   "visitas": 1553,
    "pracas": [
     {
      "ordem": 1,
@@ -587,7 +587,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 120.000,00",
-   "visitas": 1501,
+   "visitas": 1619,
    "pracas": [
     {
      "ordem": 1,
@@ -614,7 +614,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 800.000,00",
-   "visitas": 1511,
+   "visitas": 1628,
    "pracas": [
     {
      "ordem": 1,
@@ -641,7 +641,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 150.000,00",
-   "visitas": 1493,
+   "visitas": 1622,
    "pracas": [
     {
      "ordem": 1,
@@ -668,7 +668,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 1498,
+   "visitas": 1615,
    "pracas": [
     {
      "ordem": 1,
@@ -695,7 +695,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 340.000,00",
-   "visitas": 1602,
+   "visitas": 1720,
    "pracas": [
     {
      "ordem": 1,
@@ -722,7 +722,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 2421,
+   "visitas": 2558,
    "pracas": [
     {
      "ordem": 1,
@@ -749,7 +749,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 2648,
+   "visitas": 2795,
    "pracas": [
     {
      "ordem": 1,
@@ -776,7 +776,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.900.000,00",
-   "visitas": 1590,
+   "visitas": 1705,
    "pracas": [
     {
      "ordem": 1,
@@ -803,7 +803,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 295.000,00",
-   "visitas": 1585,
+   "visitas": 1699,
    "pracas": [
     {
      "ordem": 1,
@@ -830,7 +830,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 1838,
+   "visitas": 1968,
    "pracas": [
     {
      "ordem": 1,
@@ -857,7 +857,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.000,00",
-   "visitas": 2517,
+   "visitas": 2691,
    "pracas": [
     {
      "ordem": 1,
@@ -884,7 +884,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 140.000,00",
-   "visitas": 1581,
+   "visitas": 1693,
    "pracas": [
     {
      "ordem": 1,
@@ -911,7 +911,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 6.150.000,00",
-   "visitas": 2830,
+   "visitas": 2950,
    "pracas": [
     {
      "ordem": 1,
@@ -938,7 +938,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 40.000,00",
-   "visitas": 4246,
+   "visitas": 4455,
    "pracas": [
     {
      "ordem": 1,
@@ -974,7 +974,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 3552,
+   "visitas": 3674,
    "pracas": [
     {
      "ordem": 1,
@@ -1001,7 +1001,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 70.000,00",
-   "visitas": 3641,
+   "visitas": 3758,
    "pracas": [
     {
      "ordem": 1,
@@ -1028,7 +1028,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 4.200.000,00",
-   "visitas": 908,
+   "visitas": 1032,
    "pracas": [
     {
      "ordem": 1,
@@ -1055,7 +1055,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.110.645,00",
-   "visitas": 38,
+   "visitas": 182,
    "pracas": [
     {
      "ordem": 1,
@@ -1082,7 +1082,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 728.190,00",
-   "visitas": 40,
+   "visitas": 190,
    "pracas": [
     {
      "ordem": 1,
@@ -1099,7 +1099,7 @@
    "id": 2029,
    "titulo": "Sala Comercial 113m² - Rio de Janeiro/RJ",
    "url": "https://leiloariasmart.com.br/imovel/2029",
-   "imagem": null,
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/6fce635f2e19a34eb6b46ccb188e6c52.jpg",
    "tipo": "Sala comercial",
    "cidade": "Rio de Janeiro",
    "uf": "RJ",
@@ -1109,7 +1109,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 562.500,00",
-   "visitas": 37,
+   "visitas": 182,
    "pracas": [
     {
      "ordem": 1,
@@ -1118,6 +1118,519 @@
      "dataBr": "22/12/2026",
      "hora": "10:20",
      "valor": "R$ 562.500,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2030,
+   "titulo": "Salas Comerciais 89m² - Açailândia/MA",
+   "url": "https://leiloariasmart.com.br/imovel/2030",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/4a72d33660cd72d2058716627359a381.jpg",
+   "tipo": "Sala comercial",
+   "cidade": "Açailândia",
+   "uf": "MA",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 255.645,00",
+   "visitas": 81,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "10:30",
+     "valor": "R$ 255.645,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2031,
+   "titulo": "Cobertura 484m² - Rio de Janeiro/RJ",
+   "url": "https://leiloariasmart.com.br/imovel/2031",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/c85a65bf4b607d3f63db0ba13de9b8ce.jpg",
+   "tipo": "Cobertura",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 10.790.000,00",
+   "visitas": 84,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "10:40",
+     "valor": "R$ 10.790.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2032,
+   "titulo": "Casa 700m² - Florianópolis/SC",
+   "url": "https://leiloariasmart.com.br/imovel/2032",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/33dc59d6878f33249200de2196e095e6.jpg",
+   "tipo": "Casa",
+   "cidade": "Florianópolis",
+   "uf": "SC",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 1.540.000,00",
+   "visitas": 96,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "10:50",
+     "valor": "R$ 1.540.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2033,
+   "titulo": "Sala Comercial 64m² - Rio de Janeiro/RJ",
+   "url": "https://leiloariasmart.com.br/imovel/2033",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/da7b6c89fb7c762d77c99130079e7afe.jpg",
+   "tipo": "Sala comercial",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 89.600,00",
+   "visitas": 74,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "11:00",
+     "valor": "R$ 89.600,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2034,
+   "titulo": "Sala Comercial 64m² - Rio de Janeiro/RJ",
+   "url": "https://leiloariasmart.com.br/imovel/2034",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/b298158e10a60612b0a277cbbe07fff1.jpg",
+   "tipo": "Sala comercial",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 89.600,00",
+   "visitas": 75,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "11:10",
+     "valor": "R$ 89.600,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2035,
+   "titulo": "Terreno 1.273m² - Ribeirão Preto/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2035",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/aff64d9a21493fcaec90498f71c99bc5.jpg",
+   "tipo": "Terreno",
+   "cidade": "Ribeirão Preto",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 647.190,00",
+   "visitas": 74,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "11:20",
+     "valor": "R$ 647.190,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2037,
+   "titulo": "Casa 220m² - São João de Meriti/RJ",
+   "url": "https://leiloariasmart.com.br/imovel/2037",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/a1dc5b0c5069f5ff37efeb4d07779a3e.jpg",
+   "tipo": "Casa",
+   "cidade": "São João de Meriti",
+   "uf": "RJ",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 204.000,00",
+   "visitas": 66,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "11:30",
+     "valor": "R$ 204.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2038,
+   "titulo": "Apto 254m² - Bauru/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2038",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/4893da8577e03ef1081ac480e4237c48.jpg",
+   "tipo": "Apartamento",
+   "cidade": "Bauru",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 564.000,00",
+   "visitas": 65,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "11:40",
+     "valor": "R$ 564.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2039,
+   "titulo": "Casa 115m² - Luís Antônio/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2039",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/afe6fe9b8e80e3fdab2cafe77c7f5c69.jpg",
+   "tipo": "Casa",
+   "cidade": "Luís Antônio",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 293.978,07",
+   "visitas": 61,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "11:50",
+     "valor": "R$ 293.978,07",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2042,
+   "titulo": "Salas Comerciais 364m² - São José/SC",
+   "url": "https://leiloariasmart.com.br/imovel/2042",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/eb14cdc3c51a6918d5092e8f0722f91a.jpg",
+   "tipo": "Sala comercial",
+   "cidade": "São José",
+   "uf": "SC",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 1.619.190,00",
+   "visitas": 53,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "13:30",
+     "valor": "R$ 1.619.190,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2043,
+   "titulo": "Casa 289m² - Goiânia/GO",
+   "url": "https://leiloariasmart.com.br/imovel/2043",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/a84a97c2269c412637bb79510f5e196b.jpg",
+   "tipo": "Casa",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 445.500,00",
+   "visitas": 53,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "13:40",
+     "valor": "R$ 445.500,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2045,
+   "titulo": "Casa 760m² - São Paulo/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2045",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/1c8cd258c703553c04682d3e10abdd78.jpg",
+   "tipo": "Casa",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 6.636.000,00",
+   "visitas": 53,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "13:50",
+     "valor": "R$ 6.636.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2047,
+   "titulo": "Apto 46m² - Várzea Grande/MT",
+   "url": "https://leiloariasmart.com.br/imovel/2047",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/b04e2dff7dac7d28c6fc1894e75659b5.jpg",
+   "tipo": "Apartamento",
+   "cidade": "Várzea Grande",
+   "uf": "MT",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 94.000,00",
+   "visitas": 49,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 94.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2049,
+   "titulo": "Casa 497m² - Cascavel/CE",
+   "url": "https://leiloariasmart.com.br/imovel/2049",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/2fc0ee5afb6577fdf5a2988841deeb64.jpg",
+   "tipo": "Casa",
+   "cidade": "Cascavel",
+   "uf": "CE",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 396.000,00",
+   "visitas": 49,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "14:10",
+     "valor": "R$ 396.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2040,
+   "titulo": "Cobertura 123m² - Camaçari/BA",
+   "url": "https://leiloariasmart.com.br/imovel/2040",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/1a1adaed7e9d696da56ae3d4a416c68a.jpg",
+   "tipo": "Cobertura",
+   "cidade": "Camaçari",
+   "uf": "BA",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 270.000,00",
+   "visitas": 52,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "14:20",
+     "valor": "R$ 270.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2041,
+   "titulo": "Cobertura 164m² - Salvador/BA",
+   "url": "https://leiloariasmart.com.br/imovel/2041",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/c1aa63ee3d5e6da9c6972b28cc02fad5.jpg",
+   "tipo": "Cobertura",
+   "cidade": "Salvador",
+   "uf": "BA",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 592.650,00",
+   "visitas": 51,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "14:30",
+     "valor": "R$ 592.650,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2044,
+   "titulo": "Casa em Condomínio 172m² - Colombo/PR",
+   "url": "https://leiloariasmart.com.br/imovel/2044",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/8c0ccf6ecb9cd2294dd0f743a0e0e1c9.jpg",
+   "tipo": "Casa de Condomínio",
+   "cidade": "Colombo",
+   "uf": "PR",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 300.000,00",
+   "visitas": 52,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "14:40",
+     "valor": "R$ 300.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2046,
+   "titulo": "Terreno 2.543m² - Cotia/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2046",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/6066018eda787b17e951e4cce5d9b201.jpg",
+   "tipo": "Terreno",
+   "cidade": "Cotia",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 444.000,00",
+   "visitas": 49,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "14:50",
+     "valor": "R$ 444.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2048,
+   "titulo": "Casa 200m² - Bossoroca/RS",
+   "url": "https://leiloariasmart.com.br/imovel/2048",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/2b25b6d9aa604e2ba6c772f1cf7ec956.jpg",
+   "tipo": "Casa",
+   "cidade": "Bossoroca",
+   "uf": "RS",
+   "modalidade": "Extrajudicial",
+   "comitente": "Banco Inter S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 168.000,00",
+   "visitas": 52,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2026-12-22",
+     "dataBr": "22/12/2026",
+     "hora": "15:00",
+     "valor": "R$ 168.000,00",
      "encerrada": false
     }
    ]
@@ -1136,7 +1649,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.350.000,00",
-   "visitas": 545,
+   "visitas": 667,
    "pracas": [
     {
      "ordem": 1,
@@ -1163,7 +1676,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 600.000,00",
-   "visitas": 436,
+   "visitas": 558,
    "pracas": [
     {
      "ordem": 1,
@@ -1172,6 +1685,33 @@
      "dataBr": "06/01/2027",
      "hora": "14:00",
      "valor": "R$ 600.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2036,
+   "titulo": "Terreno 329m² - Muriaé/MG",
+   "url": "https://leiloariasmart.com.br/imovel/2036",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/dab78c207ae045da7dfa9bb15e91fc34.png",
+   "tipo": "Terreno",
+   "cidade": "Muriaé",
+   "uf": "MG",
+   "modalidade": "Extrajudicial",
+   "comitente": "Cresol Rosário de Limeira",
+   "situacao": "Desocupado",
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 80.000,00",
+   "visitas": 68,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-08",
+     "dataBr": "08/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 80.000,00",
      "encerrada": false
     }
    ]
@@ -1190,7 +1730,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 515.619,91",
-   "visitas": 87,
+   "visitas": 481,
    "pracas": [
     {
      "ordem": 1,
@@ -1226,7 +1766,7 @@
    "desconto": "26%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 2.794.422,23",
-   "visitas": 2601,
+   "visitas": 2761,
    "pracas": [
     {
      "ordem": 1,
@@ -1262,7 +1802,7 @@
    "desconto": "-6%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 1.764.925,86",
-   "visitas": 1396,
+   "visitas": 1504,
    "pracas": [
     {
      "ordem": 1,
@@ -1298,7 +1838,7 @@
    "desconto": "63%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 581.361,48",
-   "visitas": 58,
+   "visitas": 201,
    "pracas": [
     {
      "ordem": 1,
@@ -1334,7 +1874,7 @@
    "desconto": "-8%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 580.287,79",
-   "visitas": 68,
+   "visitas": 211,
    "pracas": [
     {
      "ordem": 1,
@@ -1370,7 +1910,7 @@
    "desconto": "30%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 135.827,39",
-   "visitas": 890,
+   "visitas": 1032,
    "pracas": [
     {
      "ordem": 1,
@@ -1406,7 +1946,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 219.900,00",
-   "visitas": 2405,
+   "visitas": 2648,
    "pracas": [
     {
      "ordem": 1,
