@@ -1,8 +1,8 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-12-08T23:32:54.524Z",
- "total": 70,
- "totalPracas": 77,
+ "atualizadoEm": "2026-12-10T02:59:59.359Z",
+ "total": 69,
+ "totalPracas": 76,
  "primeiraData": "2026-12-03",
  "ultimaData": "2027-01-14",
  "lotes": [
@@ -20,7 +20,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 999.900,00",
-   "visitas": 1558,
+   "visitas": 1730,
    "pracas": [
     {
      "ordem": 1,
@@ -47,7 +47,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 429.900,00",
-   "visitas": 1697,
+   "visitas": 1865,
    "pracas": [
     {
      "ordem": 1,
@@ -74,7 +74,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.900,00",
-   "visitas": 2546,
+   "visitas": 2811,
    "pracas": [
     {
      "ordem": 1,
@@ -101,7 +101,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 349.900,00",
-   "visitas": 2644,
+   "visitas": 2967,
    "pracas": [
     {
      "ordem": 1,
@@ -128,7 +128,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 299.900,00",
-   "visitas": 1459,
+   "visitas": 1608,
    "pracas": [
     {
      "ordem": 1,
@@ -155,7 +155,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 2630,
+   "visitas": 2918,
    "pracas": [
     {
      "ordem": 1,
@@ -182,7 +182,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 269.900,00",
-   "visitas": 2966,
+   "visitas": 3193,
    "pracas": [
     {
      "ordem": 1,
@@ -209,7 +209,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 249.900,00",
-   "visitas": 1730,
+   "visitas": 1889,
    "pracas": [
     {
      "ordem": 1,
@@ -236,7 +236,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 199.900,00",
-   "visitas": 2508,
+   "visitas": 2763,
    "pracas": [
     {
      "ordem": 1,
@@ -263,7 +263,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.900,00",
-   "visitas": 1477,
+   "visitas": 1623,
    "pracas": [
     {
      "ordem": 1,
@@ -290,7 +290,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.900,00",
-   "visitas": 2607,
+   "visitas": 2907,
    "pracas": [
     {
      "ordem": 1,
@@ -317,7 +317,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 4518,
+   "visitas": 4791,
    "pracas": [
     {
      "ordem": 1,
@@ -344,7 +344,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 3.500.000,00",
-   "visitas": 2707,
+   "visitas": 2850,
    "pracas": [
     {
      "ordem": 1,
@@ -371,7 +371,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 399.000,00",
-   "visitas": 2775,
+   "visitas": 3009,
    "pracas": [
     {
      "ordem": 1,
@@ -398,7 +398,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 176.000,00",
-   "visitas": 3376,
+   "visitas": 3678,
    "pracas": [
     {
      "ordem": 1,
@@ -425,7 +425,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 159.000,00",
-   "visitas": 3084,
+   "visitas": 3346,
    "pracas": [
     {
      "ordem": 1,
@@ -452,7 +452,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 90.000,00",
-   "visitas": 2838,
+   "visitas": 3071,
    "pracas": [
     {
      "ordem": 1,
@@ -479,7 +479,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 1668,
+   "visitas": 1803,
    "pracas": [
     {
      "ordem": 1,
@@ -506,7 +506,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 500.000,00",
-   "visitas": 2672,
+   "visitas": 2919,
    "pracas": [
     {
      "ordem": 1,
@@ -533,7 +533,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 390.000,00",
-   "visitas": 2718,
+   "visitas": 2943,
    "pracas": [
     {
      "ordem": 1,
@@ -560,7 +560,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 1553,
+   "visitas": 1689,
    "pracas": [
     {
      "ordem": 1,
@@ -587,7 +587,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 120.000,00",
-   "visitas": 1619,
+   "visitas": 1763,
    "pracas": [
     {
      "ordem": 1,
@@ -614,7 +614,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 800.000,00",
-   "visitas": 1628,
+   "visitas": 1764,
    "pracas": [
     {
      "ordem": 1,
@@ -641,7 +641,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 150.000,00",
-   "visitas": 1622,
+   "visitas": 1773,
    "pracas": [
     {
      "ordem": 1,
@@ -668,7 +668,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 1615,
+   "visitas": 1757,
    "pracas": [
     {
      "ordem": 1,
@@ -695,7 +695,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 340.000,00",
-   "visitas": 1720,
+   "visitas": 1866,
    "pracas": [
     {
      "ordem": 1,
@@ -722,7 +722,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 2558,
+   "visitas": 2749,
    "pracas": [
     {
      "ordem": 1,
@@ -749,7 +749,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 2795,
+   "visitas": 3031,
    "pracas": [
     {
      "ordem": 1,
@@ -776,7 +776,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.900.000,00",
-   "visitas": 1705,
+   "visitas": 1836,
    "pracas": [
     {
      "ordem": 1,
@@ -803,7 +803,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 295.000,00",
-   "visitas": 1699,
+   "visitas": 1834,
    "pracas": [
     {
      "ordem": 1,
@@ -830,7 +830,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 1968,
+   "visitas": 2121,
    "pracas": [
     {
      "ordem": 1,
@@ -857,7 +857,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 149.000,00",
-   "visitas": 2691,
+   "visitas": 2935,
    "pracas": [
     {
      "ordem": 1,
@@ -884,7 +884,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 140.000,00",
-   "visitas": 1693,
+   "visitas": 1828,
    "pracas": [
     {
      "ordem": 1,
@@ -911,7 +911,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 6.150.000,00",
-   "visitas": 2950,
+   "visitas": 3091,
    "pracas": [
     {
      "ordem": 1,
@@ -938,7 +938,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 40.000,00",
-   "visitas": 4455,
+   "visitas": 4783,
    "pracas": [
     {
      "ordem": 1,
@@ -974,7 +974,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 3674,
+   "visitas": 3813,
    "pracas": [
     {
      "ordem": 1,
@@ -1001,7 +1001,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 70.000,00",
-   "visitas": 3758,
+   "visitas": 3897,
    "pracas": [
     {
      "ordem": 1,
@@ -1028,7 +1028,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 4.200.000,00",
-   "visitas": 1032,
+   "visitas": 1168,
    "pracas": [
     {
      "ordem": 1,
@@ -1043,10 +1043,10 @@
   },
   {
    "id": 2027,
-   "titulo": "Casa 300m² - Taboão da Serra/SP",
+   "titulo": "Prédio Comercial 300m² - Taboão da Serra/SP",
    "url": "https://leiloariasmart.com.br/imovel/2027",
    "imagem": "https://leiloariasmart.com.br/_admin_/upload/f94ca9702d989f40a4687cbc22eb697e.jpg",
-   "tipo": "Casa",
+   "tipo": "Prédio",
    "cidade": "Taboão da Serra",
    "uf": "SP",
    "modalidade": "Extrajudicial",
@@ -1055,7 +1055,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.110.645,00",
-   "visitas": 182,
+   "visitas": 341,
    "pracas": [
     {
      "ordem": 1,
@@ -1082,7 +1082,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 728.190,00",
-   "visitas": 190,
+   "visitas": 621,
    "pracas": [
     {
      "ordem": 1,
@@ -1109,7 +1109,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 562.500,00",
-   "visitas": 182,
+   "visitas": 333,
    "pracas": [
     {
      "ordem": 1,
@@ -1136,7 +1136,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 255.645,00",
-   "visitas": 81,
+   "visitas": 231,
    "pracas": [
     {
      "ordem": 1,
@@ -1163,7 +1163,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 10.790.000,00",
-   "visitas": 84,
+   "visitas": 241,
    "pracas": [
     {
      "ordem": 1,
@@ -1190,7 +1190,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.540.000,00",
-   "visitas": 96,
+   "visitas": 562,
    "pracas": [
     {
      "ordem": 1,
@@ -1217,7 +1217,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.600,00",
-   "visitas": 74,
+   "visitas": 230,
    "pracas": [
     {
      "ordem": 1,
@@ -1244,7 +1244,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.600,00",
-   "visitas": 75,
+   "visitas": 225,
    "pracas": [
     {
      "ordem": 1,
@@ -1271,7 +1271,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 647.190,00",
-   "visitas": 74,
+   "visitas": 510,
    "pracas": [
     {
      "ordem": 1,
@@ -1298,7 +1298,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 204.000,00",
-   "visitas": 66,
+   "visitas": 220,
    "pracas": [
     {
      "ordem": 1,
@@ -1325,7 +1325,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 564.000,00",
-   "visitas": 65,
+   "visitas": 432,
    "pracas": [
     {
      "ordem": 1,
@@ -1352,7 +1352,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 293.978,07",
-   "visitas": 61,
+   "visitas": 459,
    "pracas": [
     {
      "ordem": 1,
@@ -1379,7 +1379,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.619.190,00",
-   "visitas": 53,
+   "visitas": 209,
    "pracas": [
     {
      "ordem": 1,
@@ -1406,7 +1406,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 445.500,00",
-   "visitas": 53,
+   "visitas": 204,
    "pracas": [
     {
      "ordem": 1,
@@ -1415,33 +1415,6 @@
      "dataBr": "22/12/2026",
      "hora": "13:40",
      "valor": "R$ 445.500,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2045,
-   "titulo": "Casa 760m² - São Paulo/SP",
-   "url": "https://leiloariasmart.com.br/imovel/2045",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/1c8cd258c703553c04682d3e10abdd78.jpg",
-   "tipo": "Casa",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "Banco Inter S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 6.636.000,00",
-   "visitas": 53,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-22",
-     "dataBr": "22/12/2026",
-     "hora": "13:50",
-     "valor": "R$ 6.636.000,00",
      "encerrada": false
     }
    ]
@@ -1460,7 +1433,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 94.000,00",
-   "visitas": 49,
+   "visitas": 439,
    "pracas": [
     {
      "ordem": 1,
@@ -1487,7 +1460,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 396.000,00",
-   "visitas": 49,
+   "visitas": 378,
    "pracas": [
     {
      "ordem": 1,
@@ -1514,7 +1487,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 270.000,00",
-   "visitas": 52,
+   "visitas": 381,
    "pracas": [
     {
      "ordem": 1,
@@ -1541,7 +1514,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 592.650,00",
-   "visitas": 51,
+   "visitas": 402,
    "pracas": [
     {
      "ordem": 1,
@@ -1568,7 +1541,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 300.000,00",
-   "visitas": 52,
+   "visitas": 365,
    "pracas": [
     {
      "ordem": 1,
@@ -1595,7 +1568,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 444.000,00",
-   "visitas": 49,
+   "visitas": 393,
    "pracas": [
     {
      "ordem": 1,
@@ -1622,7 +1595,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 168.000,00",
-   "visitas": 52,
+   "visitas": 208,
    "pracas": [
     {
      "ordem": 1,
@@ -1649,7 +1622,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.350.000,00",
-   "visitas": 667,
+   "visitas": 792,
    "pracas": [
     {
      "ordem": 1,
@@ -1676,7 +1649,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 600.000,00",
-   "visitas": 558,
+   "visitas": 698,
    "pracas": [
     {
      "ordem": 1,
@@ -1703,7 +1676,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 68,
+   "visitas": 216,
    "pracas": [
     {
      "ordem": 1,
@@ -1730,7 +1703,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 515.619,91",
-   "visitas": 481,
+   "visitas": 903,
    "pracas": [
     {
      "ordem": 1,
@@ -1766,7 +1739,7 @@
    "desconto": "26%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 2.794.422,23",
-   "visitas": 2761,
+   "visitas": 3014,
    "pracas": [
     {
      "ordem": 1,
@@ -1802,7 +1775,7 @@
    "desconto": "-6%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 1.764.925,86",
-   "visitas": 1504,
+   "visitas": 1638,
    "pracas": [
     {
      "ordem": 1,
@@ -1838,7 +1811,7 @@
    "desconto": "63%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 581.361,48",
-   "visitas": 201,
+   "visitas": 355,
    "pracas": [
     {
      "ordem": 1,
@@ -1874,7 +1847,7 @@
    "desconto": "-8%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 580.287,79",
-   "visitas": 211,
+   "visitas": 342,
    "pracas": [
     {
      "ordem": 1,
@@ -1910,7 +1883,7 @@
    "desconto": "30%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 135.827,39",
-   "visitas": 1032,
+   "visitas": 1308,
    "pracas": [
     {
      "ordem": 1,
@@ -1946,7 +1919,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 219.900,00",
-   "visitas": 2648,
+   "visitas": 2915,
    "pracas": [
     {
      "ordem": 1,
