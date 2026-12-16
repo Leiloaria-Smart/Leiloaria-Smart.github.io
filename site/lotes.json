@@ -1,443 +1,11 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-12-16T05:56:36.443Z",
- "total": 61,
- "totalPracas": 70,
+ "atualizadoEm": "2026-12-16T21:03:36.916Z",
+ "total": 46,
+ "totalPracas": 56,
  "primeiraData": "2026-12-03",
- "ultimaData": "2027-01-14",
+ "ultimaData": "2027-01-15",
  "lotes": [
-  {
-   "id": 1996,
-   "titulo": "Casa 102m² – Feira de Santana/BA",
-   "url": "https://leiloariasmart.com.br/imovel/1996",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/14e942d2d66886871594dd3bf3c47c2c.jpg",
-   "tipo": "Casa",
-   "cidade": "Feira de Santana",
-   "uf": "BA",
-   "modalidade": "Extrajudicial",
-   "comitente": "Santiago Home Equity FIDC",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 100.000,00",
-   "visitas": 2631,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": null,
-     "valor": "R$ 100.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1998,
-   "titulo": "Casa 210m² – Jacarepaguá/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1998",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/5deb0c730be18eff9f19d86b1f94f6a0.jpg",
-   "tipo": "Casa",
-   "cidade": "Jacarepaguá",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 500.000,00",
-   "visitas": 4173,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "10:10",
-     "valor": "R$ 500.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2000,
-   "titulo": "Casa 201m² – Rio Claro/SP",
-   "url": "https://leiloariasmart.com.br/imovel/2000",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/633bd36710faaa69e425a1a0d37d4fb8.jpg",
-   "tipo": "Casa",
-   "cidade": "Rio Claro",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 390.000,00",
-   "visitas": 4163,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "10:20",
-     "valor": "R$ 390.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2002,
-   "titulo": "Terreno 190m² – Teresina/PI",
-   "url": "https://leiloariasmart.com.br/imovel/2002",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/dea3cdf7f41ce5d72d36b0e49a06ccd1.jpg",
-   "tipo": "Terreno",
-   "cidade": "Teresina",
-   "uf": "PI",
-   "modalidade": "Extrajudicial",
-   "comitente": "Santiago Home Equity FIDC",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 100.000,00",
-   "visitas": 2552,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "10:30",
-     "valor": "R$ 100.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2005,
-   "titulo": "Apartamento 45m² – Rio de Janeiro/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/2005",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/c604d42e6a0c955804a57a1692cd0eaa.jpg",
-   "tipo": "Apartamento",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Santiago Home Equity FIDC",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 120.000,00",
-   "visitas": 2696,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "10:40",
-     "valor": "R$ 120.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2006,
-   "titulo": "Cobertura 204m² – Guarujá/SP",
-   "url": "https://leiloariasmart.com.br/imovel/2006",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/51a9e141f1fed103eb47290a478dbe36.jpg",
-   "tipo": "Cobertura",
-   "cidade": "Guarujá",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 800.000,00",
-   "visitas": 2647,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "10:50",
-     "valor": "R$ 800.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1997,
-   "titulo": "Apartamento 45m² – Guarulhos/SP",
-   "url": "https://leiloariasmart.com.br/imovel/1997",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/cffaa11c8a482dfb25c7f9920b6d81e9.jpg",
-   "tipo": "Apartamento",
-   "cidade": "Guarulhos",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 150.000,00",
-   "visitas": 2653,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "11:00",
-     "valor": "R$ 150.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1999,
-   "titulo": "Apartamento 54m² – Ribeirão Preto/SP",
-   "url": "https://leiloariasmart.com.br/imovel/1999",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/f8051a39bd59225a6fcf3411fe69d576.jpg",
-   "tipo": "Apartamento",
-   "cidade": "Ribeirão Preto",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "Santiago Home Equity FIDC",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 190.000,00",
-   "visitas": 2640,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "11:10",
-     "valor": "R$ 190.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2001,
-   "titulo": "Sobrado 92m² – São Paulo/SP",
-   "url": "https://leiloariasmart.com.br/imovel/2001",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/e99dc74ef342eed3be6d17e08e5a9f55.jpg",
-   "tipo": "Sobrado",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 340.000,00",
-   "visitas": 2788,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "11:20",
-     "valor": "R$ 340.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2003,
-   "titulo": "Casa 340m² – Campina Grande/PB",
-   "url": "https://leiloariasmart.com.br/imovel/2003",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/b5df9f5d4240d73fdd5a73ac78109101.jpg",
-   "tipo": "Casa",
-   "cidade": "Campina Grande",
-   "uf": "PB",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 200.000,00",
-   "visitas": 3987,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "11:30",
-     "valor": "R$ 200.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2004,
-   "titulo": "Casa 126m² – Paranavaí/PR",
-   "url": "https://leiloariasmart.com.br/imovel/2004",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/4d3902dd74d4bd566476e72a9b13dbbd.jpg",
-   "tipo": "Casa",
-   "cidade": "Paranavaí",
-   "uf": "PR",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 200.000,00",
-   "visitas": 4216,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "11:40",
-     "valor": "R$ 200.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1994,
-   "titulo": "3 Terrenos Urb 2500m² cada - Brasília/DF",
-   "url": "https://leiloariasmart.com.br/imovel/1994",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/b1d001809a36a04c062b6f215bb37e9b.png",
-   "tipo": "Terreno",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "modalidade": "Extrajudicial",
-   "comitente": "VIRGO Companhia de Securitização S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 1.900.000,00",
-   "visitas": 2741,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 1.900.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1992,
-   "titulo": "Casa 74m² – São Mateus/ES",
-   "url": "https://leiloariasmart.com.br/imovel/1992",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/dc1f905987d813a73ac76a820632c0a5.jpg",
-   "tipo": "Casa",
-   "cidade": "São Mateus",
-   "uf": "ES",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 295.000,00",
-   "visitas": 2743,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 295.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1993,
-   "titulo": "Apartamento 62m² – São Paulo/SP",
-   "url": "https://leiloariasmart.com.br/imovel/1993",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/06f41c2cd536fbe35afcb8584a04c58d.png",
-   "tipo": "Apartamento",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 190.000,00",
-   "visitas": 3569,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 190.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1991,
-   "titulo": "Apto 62m² - Nova Iguaçu / RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1991",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/3b273cf4188f14ac7e891502bc0168b4.png",
-   "tipo": "Apartamento",
-   "cidade": null,
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "RIZA SECURITIZADORA S.A",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 149.000,00",
-   "visitas": 4161,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 149.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1987,
-   "titulo": "Casa de Condomínio 347m² - Itaboraí/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/1987",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/e75048b6d84e14ae179ec76d35545471.png",
-   "tipo": "Casa de Condomínio",
-   "cidade": "Itaboraí",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "Santiago Home Equity FIDC",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 140.000,00",
-   "visitas": 2690,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2026-12-16",
-     "dataBr": "16/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 140.000,00",
-     "encerrada": false
-    }
-   ]
-  },
   {
    "id": 1981,
    "titulo": "Terreno 7.808m² - São Paulo/SP",
@@ -452,7 +20,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 6.150.000,00",
-   "visitas": 3945,
+   "visitas": 4052,
    "pracas": [
     {
      "ordem": 1,
@@ -479,7 +47,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 40.000,00",
-   "visitas": 6343,
+   "visitas": 6457,
    "pracas": [
     {
      "ordem": 1,
@@ -515,7 +83,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 4626,
+   "visitas": 4710,
    "pracas": [
     {
      "ordem": 1,
@@ -542,7 +110,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 70.000,00",
-   "visitas": 4720,
+   "visitas": 4807,
    "pracas": [
     {
      "ordem": 1,
@@ -569,7 +137,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 4.200.000,00",
-   "visitas": 1987,
+   "visitas": 2069,
    "pracas": [
     {
      "ordem": 1,
@@ -596,7 +164,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.110.645,00",
-   "visitas": 1232,
+   "visitas": 1319,
    "pracas": [
     {
      "ordem": 1,
@@ -623,7 +191,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 728.190,00",
-   "visitas": 2054,
+   "visitas": 2202,
    "pracas": [
     {
      "ordem": 1,
@@ -650,7 +218,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 562.500,00",
-   "visitas": 1202,
+   "visitas": 1284,
    "pracas": [
     {
      "ordem": 1,
@@ -677,7 +245,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 255.645,00",
-   "visitas": 1023,
+   "visitas": 1104,
    "pracas": [
     {
      "ordem": 1,
@@ -704,7 +272,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 10.790.000,00",
-   "visitas": 1113,
+   "visitas": 1197,
    "pracas": [
     {
      "ordem": 1,
@@ -731,7 +299,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.540.000,00",
-   "visitas": 1909,
+   "visitas": 2020,
    "pracas": [
     {
      "ordem": 1,
@@ -758,7 +326,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.600,00",
-   "visitas": 1101,
+   "visitas": 1181,
    "pracas": [
     {
      "ordem": 1,
@@ -785,7 +353,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 89.600,00",
-   "visitas": 1067,
+   "visitas": 1146,
    "pracas": [
     {
      "ordem": 1,
@@ -812,7 +380,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 647.190,00",
-   "visitas": 1806,
+   "visitas": 1910,
    "pracas": [
     {
      "ordem": 1,
@@ -839,7 +407,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 204.000,00",
-   "visitas": 1072,
+   "visitas": 1154,
    "pracas": [
     {
      "ordem": 1,
@@ -866,7 +434,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 564.000,00",
-   "visitas": 2356,
+   "visitas": 2475,
    "pracas": [
     {
      "ordem": 1,
@@ -893,7 +461,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 293.978,07",
-   "visitas": 1985,
+   "visitas": 2087,
    "pracas": [
     {
      "ordem": 1,
@@ -920,7 +488,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.619.190,00",
-   "visitas": 1007,
+   "visitas": 1091,
    "pracas": [
     {
      "ordem": 1,
@@ -947,7 +515,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 445.500,00",
-   "visitas": 1038,
+   "visitas": 1121,
    "pracas": [
     {
      "ordem": 1,
@@ -974,7 +542,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 200.000,00",
-   "visitas": 623,
+   "visitas": 710,
    "pracas": [
     {
      "ordem": 1,
@@ -1001,7 +569,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 150.000,00",
-   "visitas": 621,
+   "visitas": 703,
    "pracas": [
     {
      "ordem": 1,
@@ -1028,7 +596,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 120.000,00",
-   "visitas": 658,
+   "visitas": 736,
    "pracas": [
     {
      "ordem": 1,
@@ -1055,7 +623,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 100.000,00",
-   "visitas": 645,
+   "visitas": 734,
    "pracas": [
     {
      "ordem": 1,
@@ -1082,7 +650,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 94.000,00",
-   "visitas": 1877,
+   "visitas": 1975,
    "pracas": [
     {
      "ordem": 1,
@@ -1109,7 +677,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 60.000,00",
-   "visitas": 618,
+   "visitas": 700,
    "pracas": [
     {
      "ordem": 1,
@@ -1136,7 +704,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 396.000,00",
-   "visitas": 1875,
+   "visitas": 1966,
    "pracas": [
     {
      "ordem": 1,
@@ -1163,7 +731,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 270.000,00",
-   "visitas": 1878,
+   "visitas": 1978,
    "pracas": [
     {
      "ordem": 1,
@@ -1190,7 +758,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 592.650,00",
-   "visitas": 1989,
+   "visitas": 2119,
    "pracas": [
     {
      "ordem": 1,
@@ -1217,7 +785,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 300.000,00",
-   "visitas": 1909,
+   "visitas": 2017,
    "pracas": [
     {
      "ordem": 1,
@@ -1244,7 +812,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 444.000,00",
-   "visitas": 1859,
+   "visitas": 1961,
    "pracas": [
     {
      "ordem": 1,
@@ -1271,7 +839,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 168.000,00",
-   "visitas": 996,
+   "visitas": 1074,
    "pracas": [
     {
      "ordem": 1,
@@ -1298,7 +866,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 255.645,00",
-   "visitas": 714,
+   "visitas": 791,
    "pracas": [
     {
      "ordem": 1,
@@ -1325,7 +893,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 23.641.613,77",
-   "visitas": 749,
+   "visitas": 835,
    "pracas": [
     {
      "ordem": 1,
@@ -1352,7 +920,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 90.000,00",
-   "visitas": 731,
+   "visitas": 811,
    "pracas": [
     {
      "ordem": 1,
@@ -1379,7 +947,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.350.000,00",
-   "visitas": 1545,
+   "visitas": 1622,
    "pracas": [
     {
      "ordem": 1,
@@ -1406,7 +974,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 600.000,00",
-   "visitas": 1493,
+   "visitas": 1571,
    "pracas": [
     {
      "ordem": 1,
@@ -1433,7 +1001,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 952,
+   "visitas": 1030,
    "pracas": [
     {
      "ordem": 1,
@@ -1460,7 +1028,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 515.619,91",
-   "visitas": 2471,
+   "visitas": 2605,
    "pracas": [
     {
      "ordem": 1,
@@ -1484,10 +1052,10 @@
   },
   {
    "id": 1995,
-   "titulo": "Terreno 254,00m² – Balneário Camboriú/SC",
+   "titulo": "Casa 254m² – Balneário Camboriú/SC",
    "url": "https://leiloariasmart.com.br/imovel/1995",
    "imagem": "https://leiloariasmart.com.br/_admin_/upload/827641088bad11a82b5fefbdd73bbcee.jpg",
-   "tipo": "Terreno",
+   "tipo": "Casa",
    "cidade": "Balneário Camboriú",
    "uf": "SC",
    "modalidade": "Extrajudicial",
@@ -1496,7 +1064,7 @@
    "desconto": "26%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 2.794.422,23",
-   "visitas": 4195,
+   "visitas": 4289,
    "pracas": [
     {
      "ordem": 1,
@@ -1532,7 +1100,7 @@
    "desconto": "-6%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 1.764.925,86",
-   "visitas": 2378,
+   "visitas": 2453,
    "pracas": [
     {
      "ordem": 1,
@@ -1556,10 +1124,10 @@
   },
   {
    "id": 2026,
-   "titulo": "Lote Urbano 250m² – Tangará da Serra/MT",
+   "titulo": "Casa 250m² – Tangará da Serra/MT",
    "url": "https://leiloariasmart.com.br/imovel/2026",
    "imagem": "https://leiloariasmart.com.br/_admin_/upload/11a7e9267474e82c79a72069480db549.jpg",
-   "tipo": "Terreno",
+   "tipo": "Casa",
    "cidade": "Tangará da Serra",
    "uf": "MT",
    "modalidade": "Extrajudicial",
@@ -1568,7 +1136,7 @@
    "desconto": "63%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 581.361,48",
-   "visitas": 1128,
+   "visitas": 1221,
    "pracas": [
     {
      "ordem": 1,
@@ -1604,7 +1172,7 @@
    "desconto": "-8%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 580.287,79",
-   "visitas": 1077,
+   "visitas": 1155,
    "pracas": [
     {
      "ordem": 1,
@@ -1640,7 +1208,7 @@
    "desconto": "-69%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 243.543,92",
-   "visitas": 711,
+   "visitas": 785,
    "pracas": [
     {
      "ordem": 1,
@@ -1676,7 +1244,7 @@
    "desconto": "9%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 394.883,88",
-   "visitas": 720,
+   "visitas": 795,
    "pracas": [
     {
      "ordem": 1,
@@ -1712,7 +1280,7 @@
    "desconto": "30%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 135.827,39",
-   "visitas": 2528,
+   "visitas": 2636,
    "pracas": [
     {
      "ordem": 1,
@@ -1730,6 +1298,42 @@
      "dataBr": "14/01/2027",
      "hora": "14:00",
      "valor": "R$ 94.615,31",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2060,
+   "titulo": "Terreno 150m² – Americana/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2060",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/0bb41073b9210cb8fe3bd5418723fdad.jpeg",
+   "tipo": "Terreno",
+   "cidade": "Americana",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "OCGT",
+   "situacao": "Desocupado",
+   "desconto": "8%",
+   "descontoTexto": "abaixo na 2ª praça",
+   "precoDestaque": "R$ 155.155,50",
+   "visitas": 38,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "1ª praça",
+     "data": "2027-01-13",
+     "dataBr": "13/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 155.155,50",
+     "encerrada": false
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2ª praça",
+     "data": "2027-01-15",
+     "dataBr": "15/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 142.971,09",
      "encerrada": false
     }
    ]
