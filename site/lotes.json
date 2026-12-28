@@ -1,155 +1,11 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-12-24T18:44:06.412Z",
+ "atualizadoEm": "2026-12-28T22:27:30.429Z",
  "total": 14,
  "totalPracas": 24,
  "primeiraData": "2026-12-23",
  "ultimaData": "2027-03-01",
  "lotes": [
-  {
-   "id": 2024,
-   "titulo": "Apartamento 59m2 – Santos/SP",
-   "url": "https://leiloariasmart.com.br/imovel/2024",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/9838226e93dd43a37355be9970f1e9e5.jpg",
-   "tipo": "Apartamento",
-   "cidade": "Santos",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "Creditas",
-   "situacao": null,
-   "desconto": "50%",
-   "descontoTexto": "abaixo na 2ª praça",
-   "precoDestaque": "R$ 257.809,96",
-   "visitas": 5179,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "1ª praça",
-     "data": "2026-12-23",
-     "dataBr": "23/12/2026",
-     "hora": "10:00",
-     "valor": "R$ 515.619,91",
-     "encerrada": true
-    },
-    {
-     "ordem": 2,
-     "rotulo": "2ª praça",
-     "data": "2026-12-30",
-     "dataBr": "30/12/2026",
-     "hora": "10:00",
-     "valor": "R$ 257.809,96",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2021,
-   "titulo": "Casa Residencial 670m² - São Luís/MA",
-   "url": "https://leiloariasmart.com.br/imovel/2021",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/ba15c1742d3e55e913149d87d9f826df.jpg",
-   "tipo": "Casa",
-   "cidade": "São Luís",
-   "uf": "MA",
-   "modalidade": "Extrajudicial",
-   "comitente": "FIDC Crediblue",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 1.350.000,00",
-   "visitas": 2882,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2027-01-05",
-     "dataBr": "05/01/2027",
-     "hora": "14:00",
-     "valor": "R$ 1.350.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2023,
-   "titulo": "Apartamento 79m² – Mata de São João/BA",
-   "url": "https://leiloariasmart.com.br/imovel/2023",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/37d4f574697f366b3f683b7968c2dfb8.jpg",
-   "tipo": "Apartamento",
-   "cidade": "Mata de São João",
-   "uf": "BA",
-   "modalidade": "Extrajudicial",
-   "comitente": "FIDC Crediblue",
-   "situacao": null,
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 600.000,00",
-   "visitas": 2907,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2027-01-06",
-     "dataBr": "06/01/2027",
-     "hora": "14:00",
-     "valor": "R$ 600.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2036,
-   "titulo": "Terreno 329m² - Muriaé/MG",
-   "url": "https://leiloariasmart.com.br/imovel/2036",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/dab78c207ae045da7dfa9bb15e91fc34.png",
-   "tipo": "Terreno",
-   "cidade": "Muriaé",
-   "uf": "MG",
-   "modalidade": "Extrajudicial",
-   "comitente": "Cresol Rosário de Limeira",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 80.000,00",
-   "visitas": 2766,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2027-01-08",
-     "dataBr": "08/01/2027",
-     "hora": "14:00",
-     "valor": "R$ 80.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2062,
-   "titulo": "Loja Comercial 50 m² - Recreio dos Bandeirantes/RJ",
-   "url": "https://leiloariasmart.com.br/imovel/2062",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/ad5f31303486947469c0fd34fddf8c50.jpg",
-   "tipo": "Loja",
-   "cidade": "Recreio dos Bandeirantes",
-   "uf": "RJ",
-   "modalidade": "Extrajudicial",
-   "comitente": "REVERTS",
-   "situacao": "Desocupado",
-   "desconto": null,
-   "descontoTexto": null,
-   "precoDestaque": "R$ 190.000,00",
-   "visitas": 1060,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "Praça única",
-     "data": "2027-01-26",
-     "dataBr": "26/01/2027",
-     "hora": "14:00",
-     "valor": "R$ 190.000,00",
-     "encerrada": false
-    }
-   ]
-  },
   {
    "id": 1995,
    "titulo": "Casa 254m² – Balneário Camboriú/SC",
@@ -164,7 +20,7 @@
    "desconto": "26%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 2.794.422,23",
-   "visitas": 5969,
+   "visitas": 7163,
    "pracas": [
     {
      "ordem": 1,
@@ -200,7 +56,7 @@
    "desconto": "63%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 581.361,48",
-   "visitas": 3558,
+   "visitas": 5185,
    "pracas": [
     {
      "ordem": 1,
@@ -223,6 +79,114 @@
    ]
   },
   {
+   "id": 2021,
+   "titulo": "Casa Residencial 670m² - São Luís/MA",
+   "url": "https://leiloariasmart.com.br/imovel/2021",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/ba15c1742d3e55e913149d87d9f826df.jpg",
+   "tipo": "Casa",
+   "cidade": "São Luís",
+   "uf": "MA",
+   "modalidade": "Extrajudicial",
+   "comitente": "FIDC Crediblue",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 1.350.000,00",
+   "visitas": 3616,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-05",
+     "dataBr": "05/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 1.350.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2023,
+   "titulo": "Apartamento 79m² – Mata de São João/BA",
+   "url": "https://leiloariasmart.com.br/imovel/2023",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/37d4f574697f366b3f683b7968c2dfb8.jpg",
+   "tipo": "Apartamento",
+   "cidade": "Mata de São João",
+   "uf": "BA",
+   "modalidade": "Extrajudicial",
+   "comitente": "FIDC Crediblue",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 600.000,00",
+   "visitas": 3681,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-06",
+     "dataBr": "06/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 600.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2036,
+   "titulo": "Terreno 329m² - Muriaé/MG",
+   "url": "https://leiloariasmart.com.br/imovel/2036",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/dab78c207ae045da7dfa9bb15e91fc34.png",
+   "tipo": "Terreno",
+   "cidade": "Muriaé",
+   "uf": "MG",
+   "modalidade": "Extrajudicial",
+   "comitente": "Cresol Rosário de Limeira",
+   "situacao": "Desocupado",
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 80.000,00",
+   "visitas": 3690,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-08",
+     "dataBr": "08/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 80.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2062,
+   "titulo": "Loja Comercial 50 m² - Recreio dos Bandeirantes/RJ",
+   "url": "https://leiloariasmart.com.br/imovel/2062",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/ad5f31303486947469c0fd34fddf8c50.jpg",
+   "tipo": "Loja",
+   "cidade": "Recreio dos Bandeirantes",
+   "uf": "RJ",
+   "modalidade": "Extrajudicial",
+   "comitente": "REVERTS",
+   "situacao": "Desocupado",
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 190.000,00",
+   "visitas": 1747,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-26",
+     "dataBr": "26/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 190.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
    "id": 2025,
    "titulo": "Lote Industrial 1.352m² – Limeira/SP",
    "url": "https://leiloariasmart.com.br/imovel/2025",
@@ -236,7 +200,7 @@
    "desconto": "-8%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 580.287,79",
-   "visitas": 2370,
+   "visitas": 3082,
    "pracas": [
     {
      "ordem": 1,
@@ -272,7 +236,7 @@
    "desconto": "-69%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 243.543,92",
-   "visitas": 1990,
+   "visitas": 2700,
    "pracas": [
     {
      "ordem": 1,
@@ -308,7 +272,7 @@
    "desconto": "9%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 394.883,88",
-   "visitas": 1961,
+   "visitas": 2638,
    "pracas": [
     {
      "ordem": 1,
@@ -344,7 +308,7 @@
    "desconto": "30%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 135.827,39",
-   "visitas": 4493,
+   "visitas": 5566,
    "pracas": [
     {
      "ordem": 1,
@@ -380,7 +344,7 @@
    "desconto": "8%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 155.155,50",
-   "visitas": 1295,
+   "visitas": 1992,
    "pracas": [
     {
      "ordem": 1,
@@ -416,7 +380,7 @@
    "desconto": "18%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 622.331,36",
-   "visitas": 83,
+   "visitas": 843,
    "pracas": [
     {
      "ordem": 1,
@@ -452,7 +416,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 36.000,00",
-   "visitas": 1124,
+   "visitas": 1800,
    "pracas": [
     {
      "ordem": 1,
@@ -470,6 +434,42 @@
      "dataBr": "01/03/2027",
      "hora": "14:00",
      "valor": "R$ 18.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2024,
+   "titulo": "Apartamento 59m2 – Santos/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2024",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/9838226e93dd43a37355be9970f1e9e5.jpg",
+   "tipo": "Apartamento",
+   "cidade": "Santos",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "Creditas",
+   "situacao": null,
+   "desconto": "50%",
+   "descontoTexto": "abaixo na 2ª praça",
+   "precoDestaque": "R$ 257.809,96",
+   "visitas": 6833,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "1ª praça",
+     "data": "2026-12-23",
+     "dataBr": "23/12/2026",
+     "hora": "10:00",
+     "valor": "R$ 515.619,91",
+     "encerrada": true
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2ª praça",
+     "data": "2026-12-30",
+     "dataBr": "30/12/2026",
+     "hora": "10:00",
+     "valor": "R$ 257.809,96",
      "encerrada": false
     }
    ]
