@@ -1,47 +1,11 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-12-29T19:57:27.844Z",
+ "atualizadoEm": "2026-12-30T01:19:50.002Z",
  "total": 14,
  "totalPracas": 24,
  "primeiraData": "2026-12-23",
  "ultimaData": "2027-03-01",
  "lotes": [
-  {
-   "id": 1995,
-   "titulo": "Casa 254m² – Balneário Camboriú/SC",
-   "url": "https://leiloariasmart.com.br/imovel/1995",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/827641088bad11a82b5fefbdd73bbcee.jpg",
-   "tipo": "Casa",
-   "cidade": "Balneário Camboriú",
-   "uf": "SC",
-   "modalidade": "Extrajudicial",
-   "comitente": "FIDC Crediblue",
-   "situacao": null,
-   "desconto": "26%",
-   "descontoTexto": "abaixo na 2ª praça",
-   "precoDestaque": "R$ 2.067.495,62",
-   "visitas": 7508,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "1ª praça",
-     "data": "2026-12-28",
-     "dataBr": "28/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 2.794.422,23",
-     "encerrada": true
-    },
-    {
-     "ordem": 2,
-     "rotulo": "2ª praça",
-     "data": "2026-12-30",
-     "dataBr": "30/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 2.067.495,62",
-     "encerrada": false
-    }
-   ]
-  },
   {
    "id": 2026,
    "titulo": "Casa 250m² – Tangará da Serra/MT",
@@ -56,7 +20,7 @@
    "desconto": "63%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 216.979,78",
-   "visitas": 5595,
+   "visitas": 5733,
    "pracas": [
     {
      "ordem": 1,
@@ -92,7 +56,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.350.000,00",
-   "visitas": 3795,
+   "visitas": 3837,
    "pracas": [
     {
      "ordem": 1,
@@ -119,7 +83,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 600.000,00",
-   "visitas": 3859,
+   "visitas": 3904,
    "pracas": [
     {
      "ordem": 1,
@@ -146,7 +110,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 3902,
+   "visitas": 3974,
    "pracas": [
     {
      "ordem": 1,
@@ -173,7 +137,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 1930,
+   "visitas": 1970,
    "pracas": [
     {
      "ordem": 1,
@@ -200,7 +164,7 @@
    "desconto": "-8%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 580.287,79",
-   "visitas": 3249,
+   "visitas": 3296,
    "pracas": [
     {
      "ordem": 1,
@@ -236,7 +200,7 @@
    "desconto": "-69%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 243.543,92",
-   "visitas": 2870,
+   "visitas": 2911,
    "pracas": [
     {
      "ordem": 1,
@@ -272,7 +236,7 @@
    "desconto": "9%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 394.883,88",
-   "visitas": 2805,
+   "visitas": 2844,
    "pracas": [
     {
      "ordem": 1,
@@ -308,7 +272,7 @@
    "desconto": "30%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 135.827,39",
-   "visitas": 5806,
+   "visitas": 5883,
    "pracas": [
     {
      "ordem": 1,
@@ -344,7 +308,7 @@
    "desconto": "8%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 155.155,50",
-   "visitas": 2160,
+   "visitas": 2200,
    "pracas": [
     {
      "ordem": 1,
@@ -380,7 +344,7 @@
    "desconto": "18%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 622.331,36",
-   "visitas": 1032,
+   "visitas": 1075,
    "pracas": [
     {
      "ordem": 1,
@@ -416,7 +380,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 36.000,00",
-   "visitas": 1965,
+   "visitas": 2004,
    "pracas": [
     {
      "ordem": 1,
@@ -452,7 +416,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 257.809,96",
-   "visitas": 7523,
+   "visitas": 7715,
    "pracas": [
     {
      "ordem": 1,
@@ -470,6 +434,42 @@
      "dataBr": "30/12/2026",
      "hora": "10:00",
      "valor": "R$ 257.809,96",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 1995,
+   "titulo": "Casa 254m² – Balneário Camboriú/SC",
+   "url": "https://leiloariasmart.com.br/imovel/1995",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/827641088bad11a82b5fefbdd73bbcee.jpg",
+   "tipo": "Casa",
+   "cidade": "Balneário Camboriú",
+   "uf": "SC",
+   "modalidade": "Extrajudicial",
+   "comitente": "FIDC Crediblue",
+   "situacao": null,
+   "desconto": "26%",
+   "descontoTexto": "abaixo na 2ª praça",
+   "precoDestaque": "R$ 2.067.495,62",
+   "visitas": 7635,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "1ª praça",
+     "data": "2026-12-28",
+     "dataBr": "28/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 2.794.422,23",
+     "encerrada": true
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2ª praça",
+     "data": "2026-12-30",
+     "dataBr": "30/12/2026",
+     "hora": "14:00",
+     "valor": "R$ 2.067.495,62",
      "encerrada": false
     }
    ]
