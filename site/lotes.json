@@ -1,47 +1,11 @@
 {
  "fonte": "https://leiloariasmart.com.br/busca",
- "atualizadoEm": "2026-12-30T01:19:50.002Z",
- "total": 14,
- "totalPracas": 24,
- "primeiraData": "2026-12-23",
+ "atualizadoEm": "2026-12-31T01:02:40.328Z",
+ "total": 26,
+ "totalPracas": 33,
+ "primeiraData": "2027-01-05",
  "ultimaData": "2027-03-01",
  "lotes": [
-  {
-   "id": 2026,
-   "titulo": "Casa 250m² – Tangará da Serra/MT",
-   "url": "https://leiloariasmart.com.br/imovel/2026",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/11a7e9267474e82c79a72069480db549.jpg",
-   "tipo": "Casa",
-   "cidade": "Tangará da Serra",
-   "uf": "MT",
-   "modalidade": "Extrajudicial",
-   "comitente": "FIDC Crediblue",
-   "situacao": null,
-   "desconto": "63%",
-   "descontoTexto": "abaixo na 2ª praça",
-   "precoDestaque": "R$ 216.979,78",
-   "visitas": 5733,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "1ª praça",
-     "data": "2026-12-28",
-     "dataBr": "28/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 581.361,48",
-     "encerrada": true
-    },
-    {
-     "ordem": 2,
-     "rotulo": "2ª praça",
-     "data": "2026-12-30",
-     "dataBr": "30/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 216.979,78",
-     "encerrada": false
-    }
-   ]
-  },
   {
    "id": 2021,
    "titulo": "Casa Residencial 670m² - São Luís/MA",
@@ -56,7 +20,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 1.350.000,00",
-   "visitas": 3837,
+   "visitas": 4038,
    "pracas": [
     {
      "ordem": 1,
@@ -83,7 +47,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 600.000,00",
-   "visitas": 3904,
+   "visitas": 4115,
    "pracas": [
     {
      "ordem": 1,
@@ -110,7 +74,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 80.000,00",
-   "visitas": 3974,
+   "visitas": 4207,
    "pracas": [
     {
      "ordem": 1,
@@ -137,7 +101,7 @@
    "desconto": null,
    "descontoTexto": null,
    "precoDestaque": "R$ 190.000,00",
-   "visitas": 1970,
+   "visitas": 2150,
    "pracas": [
     {
      "ordem": 1,
@@ -146,6 +110,411 @@
      "dataBr": "26/01/2027",
      "hora": "14:00",
      "valor": "R$ 190.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2064,
+   "titulo": "Casa 102m² – Feira de Santana/BA",
+   "url": "https://leiloariasmart.com.br/imovel/2064",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/bd602374b747dd6a3ea517e5e6dc5bb6.jpg",
+   "tipo": "Casa",
+   "cidade": "Feira de Santana",
+   "uf": "BA",
+   "modalidade": "Extrajudicial",
+   "comitente": "Santiago Home Equity FIDC",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 100.000,00",
+   "visitas": 60,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "10:00",
+     "valor": "R$ 100.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2065,
+   "titulo": "Casa 210m² – Jacarepaguá/RJ",
+   "url": "https://leiloariasmart.com.br/imovel/2065",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/a296cf5f2aa967105746fb1ee0938f8d.jpg",
+   "tipo": "Casa",
+   "cidade": "Jacarepaguá",
+   "uf": "RJ",
+   "modalidade": "Extrajudicial",
+   "comitente": "RIZA SECURITIZADORA S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 500.000,00",
+   "visitas": 56,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "10:10",
+     "valor": "R$ 500.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2066,
+   "titulo": "Casa 201m² – Rio Claro/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2066",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/613d1b3f1cac5d47e70314e6464d9fbb.jpg",
+   "tipo": "Casa",
+   "cidade": "Rio Claro",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "RIZA SECURITIZADORA S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 390.000,00",
+   "visitas": 55,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "10:20",
+     "valor": "R$ 390.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2067,
+   "titulo": "Terreno 190m² – Teresina/PI",
+   "url": "https://leiloariasmart.com.br/imovel/2067",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/7f20aef584af5730d953fcd186580866.jpg",
+   "tipo": "Terreno",
+   "cidade": "Teresina",
+   "uf": "PI",
+   "modalidade": "Extrajudicial",
+   "comitente": "Santiago Home Equity FIDC",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 100.000,00",
+   "visitas": 53,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "10:30",
+     "valor": "R$ 100.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2068,
+   "titulo": "Apartamento 45m² – Rio de Janeiro/RJ",
+   "url": "https://leiloariasmart.com.br/imovel/2068",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/e9f3751dadf71b34b1ad6aaa3ca47d3b.jpg",
+   "tipo": "Apartamento",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ",
+   "modalidade": "Extrajudicial",
+   "comitente": "Santiago Home Equity FIDC",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 120.000,00",
+   "visitas": 54,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "10:40",
+     "valor": "R$ 120.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2069,
+   "titulo": "Cobertura 204m² – Guarujá/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2069",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/bef73d12b6229c748ec47f2928773611.jpg",
+   "tipo": "Cobertura",
+   "cidade": "Guarujá",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "RIZA SECURITIZADORA S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 800.000,00",
+   "visitas": 56,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "10:50",
+     "valor": "R$ 800.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2070,
+   "titulo": "Apartamento 45m² – Guarulhos/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2070",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/d940445fdbea81812ae8e0b36eac5460.jpg",
+   "tipo": "Apartamento",
+   "cidade": "Guarulhos",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "RIZA SECURITIZADORA S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 150.000,00",
+   "visitas": 53,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "11:00",
+     "valor": "R$ 150.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2071,
+   "titulo": "Apartamento 54m² – Ribeirão Preto/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2071",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/918f392925fc7ef899233520c6b3048e.jpg",
+   "tipo": "Apartamento",
+   "cidade": "Ribeirão Preto",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "Santiago Home Equity FIDC",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 190.000,00",
+   "visitas": 54,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "11:10",
+     "valor": "R$ 190.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2072,
+   "titulo": "Sobrado 92m² – São Paulo/SP",
+   "url": "https://leiloariasmart.com.br/imovel/2072",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/30c60e427d867eefd1756eda0b057e9c.jpg",
+   "tipo": "Sobrado",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "modalidade": "Extrajudicial",
+   "comitente": "RIZA SECURITIZADORA S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 340.000,00",
+   "visitas": 55,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "11:20",
+     "valor": "R$ 340.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2073,
+   "titulo": "Casa 340m² – Campina Grande/PB",
+   "url": "https://leiloariasmart.com.br/imovel/2073",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/4a15703d42069c8a0eb0bb33bb91f8da.jpg",
+   "tipo": "Casa",
+   "cidade": "Campina Grande",
+   "uf": "PB",
+   "modalidade": "Extrajudicial",
+   "comitente": "RIZA SECURITIZADORA S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 200.000,00",
+   "visitas": 53,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "11:30",
+     "valor": "R$ 200.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2074,
+   "titulo": "Casa 126m² – Paranavaí/PR",
+   "url": "https://leiloariasmart.com.br/imovel/2074",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/fd8e40f487400cf3b79def82b3bdc28b.jpg",
+   "tipo": "Casa",
+   "cidade": "Paranavaí",
+   "uf": "PR",
+   "modalidade": "Extrajudicial",
+   "comitente": "RIZA SECURITIZADORA S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 200.000,00",
+   "visitas": 54,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "11:40",
+     "valor": "R$ 200.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2077,
+   "titulo": "3 Terrenos Urb 2500m² cada - Brasília/DF",
+   "url": "https://leiloariasmart.com.br/imovel/2077",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/bde9679773b6f02349563c788afc6cb4.png",
+   "tipo": "Terreno",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "modalidade": "Extrajudicial",
+   "comitente": "VIRGO Companhia de Securitização S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 1.900.000,00",
+   "visitas": 31,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 1.900.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2075,
+   "titulo": "Casa 74m² – São Mateus/ES",
+   "url": "https://leiloariasmart.com.br/imovel/2075",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/cb9c89b4e3dc61458e315fc3f5917de2.jpg",
+   "tipo": "Casa",
+   "cidade": "São Mateus",
+   "uf": "ES",
+   "modalidade": "Extrajudicial",
+   "comitente": "RIZA SECURITIZADORA S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 295.000,00",
+   "visitas": 34,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 295.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2076,
+   "titulo": "Apto 62m² - Nova Iguaçu / RJ",
+   "url": "https://leiloariasmart.com.br/imovel/2076",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/63ca0382d5c4b068a367cf9b948ce2c8.png",
+   "tipo": "Apartamento",
+   "cidade": null,
+   "uf": "RJ",
+   "modalidade": "Extrajudicial",
+   "comitente": "RIZA SECURITIZADORA S.A",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 149.000,00",
+   "visitas": 31,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 149.000,00",
+     "encerrada": false
+    }
+   ]
+  },
+  {
+   "id": 2078,
+   "titulo": "Casa de Condomínio 347m² - Itaboraí/RJ",
+   "url": "https://leiloariasmart.com.br/imovel/2078",
+   "imagem": "https://leiloariasmart.com.br/_admin_/upload/d57e1256ee9bfca96dd7bab5324e985e.png",
+   "tipo": "Casa de Condomínio",
+   "cidade": "Itaboraí",
+   "uf": "RJ",
+   "modalidade": "Extrajudicial",
+   "comitente": "Santiago Home Equity FIDC",
+   "situacao": null,
+   "desconto": null,
+   "descontoTexto": null,
+   "precoDestaque": "R$ 140.000,00",
+   "visitas": 31,
+   "pracas": [
+    {
+     "ordem": 1,
+     "rotulo": "Praça única",
+     "data": "2027-01-29",
+     "dataBr": "29/01/2027",
+     "hora": "14:00",
+     "valor": "R$ 140.000,00",
      "encerrada": false
     }
    ]
@@ -164,7 +533,7 @@
    "desconto": "-8%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 580.287,79",
-   "visitas": 3296,
+   "visitas": 3480,
    "pracas": [
     {
      "ordem": 1,
@@ -200,7 +569,7 @@
    "desconto": "-69%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 243.543,92",
-   "visitas": 2911,
+   "visitas": 3093,
    "pracas": [
     {
      "ordem": 1,
@@ -236,7 +605,7 @@
    "desconto": "9%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 394.883,88",
-   "visitas": 2844,
+   "visitas": 3015,
    "pracas": [
     {
      "ordem": 1,
@@ -272,7 +641,7 @@
    "desconto": "30%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 135.827,39",
-   "visitas": 5883,
+   "visitas": 6136,
    "pracas": [
     {
      "ordem": 1,
@@ -308,7 +677,7 @@
    "desconto": "8%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 155.155,50",
-   "visitas": 2200,
+   "visitas": 2379,
    "pracas": [
     {
      "ordem": 1,
@@ -344,7 +713,7 @@
    "desconto": "18%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 622.331,36",
-   "visitas": 1075,
+   "visitas": 1264,
    "pracas": [
     {
      "ordem": 1,
@@ -380,7 +749,7 @@
    "desconto": "50%",
    "descontoTexto": "abaixo na 2ª praça",
    "precoDestaque": "R$ 36.000,00",
-   "visitas": 2004,
+   "visitas": 2181,
    "pracas": [
     {
      "ordem": 1,
@@ -398,78 +767,6 @@
      "dataBr": "01/03/2027",
      "hora": "14:00",
      "valor": "R$ 18.000,00",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 2024,
-   "titulo": "Apartamento 59m2 – Santos/SP",
-   "url": "https://leiloariasmart.com.br/imovel/2024",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/9838226e93dd43a37355be9970f1e9e5.jpg",
-   "tipo": "Apartamento",
-   "cidade": "Santos",
-   "uf": "SP",
-   "modalidade": "Extrajudicial",
-   "comitente": "Creditas",
-   "situacao": null,
-   "desconto": "50%",
-   "descontoTexto": "abaixo na 2ª praça",
-   "precoDestaque": "R$ 257.809,96",
-   "visitas": 7715,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "1ª praça",
-     "data": "2026-12-23",
-     "dataBr": "23/12/2026",
-     "hora": "10:00",
-     "valor": "R$ 515.619,91",
-     "encerrada": true
-    },
-    {
-     "ordem": 2,
-     "rotulo": "2ª praça",
-     "data": "2026-12-30",
-     "dataBr": "30/12/2026",
-     "hora": "10:00",
-     "valor": "R$ 257.809,96",
-     "encerrada": false
-    }
-   ]
-  },
-  {
-   "id": 1995,
-   "titulo": "Casa 254m² – Balneário Camboriú/SC",
-   "url": "https://leiloariasmart.com.br/imovel/1995",
-   "imagem": "https://leiloariasmart.com.br/_admin_/upload/827641088bad11a82b5fefbdd73bbcee.jpg",
-   "tipo": "Casa",
-   "cidade": "Balneário Camboriú",
-   "uf": "SC",
-   "modalidade": "Extrajudicial",
-   "comitente": "FIDC Crediblue",
-   "situacao": null,
-   "desconto": "26%",
-   "descontoTexto": "abaixo na 2ª praça",
-   "precoDestaque": "R$ 2.067.495,62",
-   "visitas": 7635,
-   "pracas": [
-    {
-     "ordem": 1,
-     "rotulo": "1ª praça",
-     "data": "2026-12-28",
-     "dataBr": "28/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 2.794.422,23",
-     "encerrada": true
-    },
-    {
-     "ordem": 2,
-     "rotulo": "2ª praça",
-     "data": "2026-12-30",
-     "dataBr": "30/12/2026",
-     "hora": "14:00",
-     "valor": "R$ 2.067.495,62",
      "encerrada": false
     }
    ]
